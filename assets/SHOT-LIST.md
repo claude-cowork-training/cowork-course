@@ -162,13 +162,26 @@ Course working format/conversation trigger only; no native installation or exter
 
 Existing-conversation source scoping, not reset memory. Fictional DemoOps details only; actual learners substitute their real details privately. See [capture notes](lesson-2-3-capture-notes.md).
 
-### Lesson 2.4 — Shared Workflows
+### Lesson 2.4 — Shared Workflows (document, test, revise and share)
 
-- [ ] `lesson-2-4-library-index.png` — `workflow-library/index.md` table with `area-cadence-name` naming.
-  - Alt: "A team workflow library index"
-- [ ] `lesson-2-4-workflow-brief.png` — filled `workflow-brief.md` with the four fields: trigger / inputs / output / owner.
-  - Alt: "A workflow brief documented to the four-field standard"
-- [ ] *(optional)* `lesson-2-4-colleague-test.png` — the colleague-test Q&A exposing a documentation gap.
+- [x] `lesson-2-4-01-initial-workflow-brief.png` — 1. Document your own workflow before testing it
+  - Alt: Real Claude Desktop viewer showing Alex's fictional initial workflow brief, with a numbered circle and arrow pointing to its trigger, inputs, output and owner fields.
+- [x] `lesson-2-4-02-colleague-test-gaps.png` — 2. Let the first colleague test expose the gaps
+  - Alt: Actual saved first colleague-test report in Claude showing the literal walk-through blocked at missing input locations, with circle 2 and an arrow to the failed walk-through.
+- [x] `lesson-2-4-03-explicit-root-version-trigger.png` — 3. Fix the document, not just the conversation
+  - Alt: Real revised workflow brief in Claude with circle 3 and an arrow highlighting the explicit course root and pinned v2 skill, above the May 2026 scope and trigger.
+- [x] `lesson-2-4-04-second-test-pass-and-limits.png` — 4. Re-test literally and state what passed
+  - Alt: Actual second colleague-test report showing no remaining in-scope questions, the metrics-path and stale-header caveats, and the documentation-only PASS result, with circle 4 and target arrow.
+- [x] `lesson-2-4-05-dana-owned-workflow.png` — 5. Document a workflow you do not own
+  - Alt: Actual Dana-owned business-report brief in Claude showing fictional ownership and clarification-pending status, with circle 5 and an arrow to its unverified status.
+- [x] `lesson-2-4-06-source-gaps-and-proposals.png` — 6. Separate unanswered rules from proposed conventions
+  - Alt: Corrected actual question table in Claude shows no defined surprising-number threshold, unspecified handling for unknown causes, and proposed conventions explicitly not approved by Dana; circle 6 points to the unknown-cause question.
+- [x] `lesson-2-4-07-library-index.png` — 7. Index the library with ownership and verification state
+  - Alt: Actual workflow library index in Claude with two named entries, distinct fictional owners and truthful verification states; circle 7 and an arrow point to the index table.
+- [x] `lesson-2-4-08-quiz-complete.png` — 8. Complete the quiz and record this lesson only
+  - Alt: Real Claude completion response states the third answer is correct, quiz 3/3 and Lesson 2.4 complete; circle 8 and arrow highlight that earned result.
+
+Every numbered target has an arrow and a matching visible step legend. Documentation-only role-play with actual source checks; no report rerun. Dana entry remains clarification-pending. See [capture notes](lesson-2-4-capture-notes.md).
 
 ### Lesson 2.5 — Capstone
 

@@ -4,6 +4,11 @@
 - Screenshots for every lesson and the demo GIF of the "start lesson 1.1" moment (full capture list in [assets/SHOT-LIST.md](assets/SHOT-LIST.md))
 - Social-preview image for the repo
 
+## [1.0.10] — 2026-12-11
+- Added 8 genuine native-PNG Lesson 2.4 steps with numbered circles, target arrows and matching accessible step legends. Original native pixels are preserved outside overlays; earlier lessons remain unchanged.
+- Preserved Alex's real initial brief and ten-question colleague test, then revised the written instructions and passed a second documentation-only role-play with zero questions for the concrete May 2026 example. No report rerun, native skill installation or memory-reset claim; author/tester bias and scope caveats are explicit.
+- Started a library with an index and two entries. Dana's DOCX workflow has eleven unanswered source-traced questions, remains unverified, and separates proposals from source facts. Reviewed source overclaims without inventing approvals. Quiz 3/3; only 2.4 progress changed; stopped before 2.5.
+
 ## [1.0.9] — 2026-11-23
 - Added seven real native-PNG Lesson2.3 steps: scoped cold prompt/digest, actual context digest, reviewed source comparison, genuine demo about draft, earn-its-place edit, core style rules. Quiz completion is verified from saved progress; the final image is omitted after desktop disconnection.
 - Preserved both digest runs and compared observed differences against the actual playbook, clients and data-handling context. Ozark's Friday condition already appears cold; status colors are assessments without defined thresholds; line caps count logical source lines, and account owners do not imply task assignments.
