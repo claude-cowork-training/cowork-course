@@ -1,8 +1,13 @@
 # Changelog
 
 ## [1.1.0] — Planned
-- Screenshots for every lesson and the demo GIF of the "start lesson 1.1" moment (full capture list in [assets/SHOT-LIST.md](assets/SHOT-LIST.md))
+- Demo GIF of the "start lesson 1.1" moment (native-PNG walkthroughs for all ten lessons are complete; capture list in [assets/SHOT-LIST.md](assets/SHOT-LIST.md))
 - Social-preview image for the repo
+
+## [1.0.11] — 2026-12-11
+- Added 13 genuine native-PNG Lesson 2.5 capstone steps with target arrows, numbered circles and matching accessible legends. All ten lesson walkthroughs are now present; earlier lesson content is preserved.
+- Used the course-supported synthetic weekly-digest fallback, preserving five actual attempts: clean and four degraded/confirmation runs. One isolated CSV cell is malformed; revisions add typed validation, limited-draft handling, an explicitly chosen demo rubric and fixture aliases. Original data/results and the two failed colleague tests are retained privately; the third documentation-only same-author test passes. RED was not exercised.
+- Completed the evidence-backed checklist, hypothetical savings estimate, local note to a fictional teammate and individual quiz3/3; recorded only designated capstone/course-completion progress. No real personal data, live account, connector grant or external handoff message. Stopped after course completion.
 
 ## [1.0.10] — 2026-12-11
 - Added 8 genuine native-PNG Lesson 2.4 steps with numbered circles, target arrows and matching accessible step legends. Original native pixels are preserved outside overlays; earlier lessons remain unchanged.

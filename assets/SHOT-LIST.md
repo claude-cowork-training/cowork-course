@@ -183,13 +183,36 @@ Existing-conversation source scoping, not reset memory. Fictional DemoOps detail
 
 Every numbered target has an arrow and a matching visible step legend. Documentation-only role-play with actual source checks; no report rerun. Dana entry remains clarification-pending. See [capture notes](lesson-2-4-capture-notes.md).
 
-### Lesson 2.5 — Capstone
+### Lesson 2.5 — Capstone (synthetic fallback, real local runs)
 
-- [ ] `lesson-2-5-checklist-done.png` — `capstone-checklist.md` fully checked off.
-  - Alt: "The capstone checklist, complete"
-- [ ] `lesson-2-5-pressure-test.png` — two runs side by side: clean input vs. degraded input, workflow surviving both.
-  - Alt: "Pressure test: the workflow handling a clean and a degraded input"
-- [ ] *(optional)* `lesson-2-5-handoff-note.png` — the finished `handoff-note.md`.
+- [x] `lesson-2-5-01-selection-gate.png` — 1. Select a frequent, repeatable, reviewable task
+  - Alt: Real Claude selection table scores the synthetic weekly digest against all three capstone criteria; numbered circle 1 and arrow point to the actual table.
+- [x] `lesson-2-5-02-brief-and-context.png` — 2. Build the brief, context, skill and workflow entry
+  - Alt: Actual capstone brief in Claude shows goal, inputs, output and constraints, with circle 2 and an arrow highlighting the brief fields.
+- [x] `lesson-2-5-03-clean-run.png` — 3. Run and review the real clean-input digest
+  - Alt: Actual newly generated clean-run digest in Claude shows three assessed client blocks, Ozark's source-backed pipeline watch and a decision ending; circle 3 and arrow highlight the output.
+- [x] `lesson-2-5-04-pressure-run.png` — 4. Pressure-test one isolated bad input
+  - Alt: Actual first pressure-run digest displays a limited-output warning for the malformed Ozark amount, with circle 4 and arrow to the warning; the pipeline watch keeps the amount unavailable.
+- [x] `lesson-2-5-05-v2-wrong-input-rule.png` — 5. Turn the pressure-test gap into written operating rules
+  - Alt: Actual v2 workflow document in Claude shows numeric validation and the written stop-versus-limited-draft rules; circle 5 and arrow highlight the limited-draft policy.
+- [x] `lesson-2-5-06-v2-confirmation.png` — 6. Confirm the revised rule on the same degraded source
+  - Alt: Actual v2 result in Claude is prominently labelled INTERNAL LIMITED REVIEW DRAFT and says validation failed on Ozark's literal bad value, with numbered circle 6 and arrow to the limitation banner.
+- [x] `lesson-2-5-07-local-handoff.png` — 7. Write a handoff someone else can follow
+  - Alt: Actual local handoff note in Claude addresses a fictional Priya and explains the workflow, document path, trigger, review and failure route; numbered circle 7 and arrow point to the note.
+- [x] `lesson-2-5-08-hypothetical-estimate.png` — 8. Label the savings estimate and its assumptions
+  - Alt: Actual estimate file in Claude lists hypothetical inputs and the 12-minute-per-run and 48-minute-four-week calculation, with limitations; circle 8 and arrow highlight calculation and caveats.
+- [x] `lesson-2-5-09-colleague-gap.png` — 9. Preserve the colleague test's actual failure
+  - Alt: Actual saved colleague test shows one unanswered status-color question and a FAIL result, with circle 9 and arrow to the forced question table.
+- [x] `lesson-2-5-10-rubric-confirmed.png` — 10. Exercise the chosen demo rubric and make name matching explicit
+  - Alt: Actual rubric-confirmed output in Claude shows Brightline GREEN and Cascadia/Ferrostar YELLOW demo assessments, while retaining the limited-draft warning; circle 10 and arrow highlight the real client blocks.
+- [x] `lesson-2-5-11-colleague-pass.png` — 11. Re-test the final documentation and record its limits
+  - Alt: Actual final colleague-test report in Claude shows no forced questions, PASS with same-author fixture scope, and RED untested; circle 11 and arrow point to the zero-question finding.
+- [x] `lesson-2-5-12-earned-checklist.png` — 12. Check the earned evidence before the final quiz
+  - Alt: Actual evidence-backed capstone checklist in Claude shows checked run/documentation/test/estimate items and the local fictional handoff, with circle 12 and arrow to the final gate evidence.
+- [x] `lesson-2-5-13-course-complete.png` — 13. Finish the quiz and record earned course completion
+  - Alt: Real Claude response states the third answer is correct, quiz 3/3 and course complete, with circle 13 and arrow highlighting the earned result.
+
+Actual runs and source-traced revisions; estimates are hypothetical, teammate fictional, note local. Same-author colleague role-play is not independent human validation; no RED fixture. Every numbered target has an arrow and matching visible step legend. See [capture notes](lesson-2-5-capture-notes.md).
 
 ## After capture
 
