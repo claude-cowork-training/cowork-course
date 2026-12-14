@@ -16,6 +16,18 @@ Only one piece of new judgment: **selection**. First workflows fail from ambitio
 
 Then the build runs the course in miniature: brief it against your context folder (2.3), package it as a skill (2.2), document it to the four-field standard (2.4), run it, review it (all of Part 1), and pressure-test it — because real inputs arrive late, malformed, and misnamed (you cleaned that folder in 1.3; your workflow will meet folders like it). Finally the **handoff note**: one paragraph to a real teammate — what this workflow does, how to run it, where the doc lives, what to do when it breaks. The note is what turns a personal productivity gain into an organizational one.
 
+
+<!-- lesson-2-5-capstone-concept-map:start -->
+## Concept map
+
+![Explanatory diagram: A capstone needs evidence at every handoff. Connect inputs, the clean run, isolated pressure test, instruction revision, scoped handoff test and final review. The saved capstone used synthetic data, documentation role-play and a hypothetical savings estimate. The diagram adds no new pass, quiz result, measured saving or real colleague validation.](../assets/lesson-2-5-capstone-concept-map.png)
+
+Connect inputs, the clean run, isolated pressure test, instruction revision, scoped handoff test and final review. The saved capstone used synthetic data, documentation role-play and a hypothetical savings estimate. The diagram adds no new pass, quiz result, measured saving or real colleague validation.
+
+**Text version:** Select inputs and write the brief → Run and preserve the clean result → Pressure-test an isolated input → Revise and verify the relevant rule → Test the written handoff → Review completion and the estimate.
+
+<!-- lesson-2-5-capstone-concept-map:end -->
+
 ## Exercise
 1. **Select:** name the recurring task. We score it against the three criteria; pick again if it fails one. (No real task available? Say "use the fallback" — you'll build the Friday client digest for Metamorfeus end to end.)
 2. **Context:** confirm `my-team-context/` (from 2.3) covers what this task needs; add what's missing.

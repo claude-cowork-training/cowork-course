@@ -18,6 +18,18 @@ The selection rule: connect the one tool that would save you the most time **thi
 
 And a course rule that's also a good starter policy: data flows in, outputs land locally. Writing back into live systems — sending the email, updating the CRM — is a bigger grant with a bigger review burden. Earn it one direction at a time.
 
+
+<!-- lesson-2-1-permissions-concept-map:start -->
+## Concept map
+
+![Explanatory diagram: A useful source does not imply permission. Define the task, inspect access scope and follow the permitted route. A live connection requires actual owner authorization; the demonstrated lesson uses the explicitly simulated calendar fallback and local outputs. The diagram is a permission model, not evidence of a grant or configured control.](../assets/lesson-2-1-permissions-concept-map.png)
+
+Define the task, inspect access scope and follow the permitted route. A live connection requires actual owner authorization; the demonstrated lesson uses the explicitly simulated calendar fallback and local outputs. The diagram is a permission model, not evidence of a grant or configured control.
+
+**Text version:** Choose the source and task → Check the requested access → Choose the permitted route → Review the local output.
+
+<!-- lesson-2-1-permissions-concept-map:end -->
+
 ## Exercise
 1. **Pick one:** which single tool would save you the most time this week? Say it and why.
 2. **Connect it** (I'll walk you through your client's connector settings), then verify: ask me to read one trivial thing from it. *No connection today? Say "use the fallback" and we run steps 3–4 on /scenarios/connector-fallback/.*

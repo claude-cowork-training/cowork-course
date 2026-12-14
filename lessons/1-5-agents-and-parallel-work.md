@@ -19,6 +19,18 @@ The tasks so far had one thread: read inputs, produce output. But the work that 
 
 One discipline carries the whole thing: **uncertainty labels survive every hop**. The source file says the Ferrostar result is "client-stated, not independently measured" — so the track file says it, so the memo says it. The moment a hedged number becomes a bare fact, your research is fiction.
 
+
+<!-- lesson-1-5-research-concept-map:start -->
+## Concept map
+
+![Explanatory diagram: Research in parallel. Synthesize after review. The three independent research tracks feed a review stage before the recommendation memo. Preserve fictional estimates and reported-but-unverified outcomes. The diagram summarizes the saved exercise; it does not rerun agents or claim a new research result.](../assets/lesson-1-5-research-concept-map.png)
+
+The three independent research tracks feed a review stage before the recommendation memo. Preserve fictional estimates and reported-but-unverified outcomes. The diagram summarizes the saved exercise; it does not rerun agents or claim a new research result.
+
+**Text version:** Three independent research tracks → Review all three saved tracks → Synthesize the recommendation → Trace the memo back to sources.
+
+<!-- lesson-1-5-research-concept-map:end -->
+
 ## Exercise (uses /scenarios/research-brief/)
 1. **Read the brief:** open `brief.md` — Dana wants a productization recommendation by Friday.
 2. **Decompose:** tell me which of the three research tasks depend on each other. (They don't — say why.)

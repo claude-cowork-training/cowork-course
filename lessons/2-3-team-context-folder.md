@@ -17,6 +17,18 @@ Attach the folder to a task and the output arrives already sounding like your te
 
 Two design rules keep the folder useful. **Every line must earn its place** by changing an output: "we value excellence" changes nothing, delete it; "red status requires a named recovery action" changes every digest, keep it. And **the folder needs an owner** — shared folders without owners rot, and a context folder describing last year's clients is worse than none, because it's confidently wrong. Ownership, naming, and maintenance get their full treatment in 2.4; today you build.
 
+
+<!-- lesson-2-3-context-concept-map:start -->
+## Concept map
+
+![Explanatory diagram: Compare outputs. Trace changes to context. Save the cold digest before reading the team context. Background, style, glossary, playbooks and examples guide the second run. Trace observed differences to actual files: Ozark Friday handling already appeared in the cold output. Status colors are assessments, no red case was tested, and this long conversation was not a memory-reset experiment.](../assets/lesson-2-3-context-concept-map.png)
+
+Save the cold digest before reading the team context. Background, style, glossary, playbooks and examples guide the second run. Trace observed differences to actual files: Ozark Friday handling already appeared in the cold output. Status colors are assessments, no red case was tested, and this long conversation was not a memory-reset experiment.
+
+**Text version:** Save the cold output first → Read the actual context folder → Run materially the same task → Compare and trace differences.
+
+<!-- lesson-2-3-context-concept-map:end -->
+
 ## Exercise (uses /scenarios/team-sim/ and /templates/team-context-folder/)
 1. **Cold run:** *"From scenarios/team-sim/weekly-inputs/, write a weekly client status digest. Save as digest-cold.md."* Read it. It's competent — and it belongs to no team in particular.
 2. **Context run:** *"Same task, but first read everything in scenarios/team-sim/ and follow it. Save as digest-with-context.md."* Compare: statuses in green/yellow/red, five-line cap, the 'needs a decision' ending, Ozark handled per Friday's note. Name three specific differences the folder caused, and find which context file caused each.

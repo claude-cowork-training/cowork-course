@@ -17,6 +17,18 @@ The part nobody tells you: **skills are drafts forever**. The first run always r
 
 **Plugins**, briefly: prebuilt capabilities you add rather than write — think of them as skills someone else maintains. The build-vs-add question is the same as anywhere: add for generic needs, build for anything with your team's judgment in it.
 
+
+<!-- lesson-2-2-revision-concept-map:start -->
+## Concept map
+
+![Explanatory diagram: Improve the instructions, then test the change. The saved v1 report introduced an unsupported next-month renewal item. Revising the instructions and rerunning on the same sources verified the targeted timing fix. This is a course Markdown skill and a conversation trigger, not proof of installing a native skill or plugin.](../assets/lesson-2-2-revision-concept-map.png)
+
+The saved v1 report introduced an unsupported next-month renewal item. Revising the instructions and rerunning on the same sources verified the targeted timing fix. This is a course Markdown skill and a conversation trigger, not proof of installing a native skill or plugin.
+
+**Text version:** Recurring brief to course-format skill → Run v1 and preserve it → Find an observed gap → Revise the instructions → Run v2 on comparable inputs.
+
+<!-- lesson-2-2-revision-concept-map:end -->
+
 ## Exercise
 1. **Choose:** which brief from Part 1 would you actually rerun — the payment-status one, the monthly report, or the research decomposition? Pick one.
 2. **Draft it as a skill:** create `skills/` in the course root, copy `templates/skill-template.md` into it, and fill it in together with me — you decide every field, especially "what good looks like."

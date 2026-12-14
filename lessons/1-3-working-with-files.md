@@ -21,6 +21,18 @@ Cowork's file skills come in three escalating levels, and this lesson runs all t
 
 One habit ties it together: **make Claude cite the file** for every claim it extracts. "Total invoiced: $21,960; payment status unknown (invoice_brightline_march.txt, INV-2026-04-Brightline.txt)" is checkable; a bare number is not.
 
+
+<!-- lesson-1-3-files-concept-map:start -->
+## Concept map
+
+![Explanatory diagram: Audit first. Organize copies. Review. Read the original files, audit their problems, organize copies and review before extracting source-cited facts. This diagram explains the lesson; it is not a new execution or permission to move/delete original files.](../assets/lesson-1-3-files-concept-map.png)
+
+Read the original files, audit their problems, organize copies and review before extracting source-cited facts. This diagram explains the lesson; it is not a new execution or permission to move/delete original files.
+
+**Text version:** Original inputs → Audit and plan → Organized copies → Review and extract.
+
+<!-- lesson-1-3-files-concept-map:end -->
+
 ## Exercise (uses /scenarios/messy-folder/)
 1. **Audit:** *"Read everything in scenarios/messy-folder and write audit.md in the course root: what each file is, plus a 'problems found' section — duplicates, outdated versions, broken data, files that don't belong."* Review the problems list. Did it catch the CSV row? The two meeting notes?
 2. **The duplicate question:** the two May 12 meeting-notes files aren't identical. Ask me to diff them and tell me which one Dana should keep — then decide if you agree. (Instructor: the informal one contains the phase-2 billing-codes signal; the right answer is *merge*, not pick.)
