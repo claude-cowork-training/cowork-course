@@ -1,6 +1,14 @@
 # [2.4] — Shared Workflows
 **Time:** ~25 minutes · **You'll finish with:** your 2.2 skill documented to the four-field standard, a workflow library started, and the colleague test passed
 
+<!-- journey-map-lesson-2-4:start -->
+![Journey map: you are at Lesson 2.4, Shared Workflows, in Part 2 of 2. Lessons 1.1, 1.2, 1.3, 1.4, 1.5, 2.1, 2.2, 2.3 are done; 2.5 is ahead.](../assets/lesson-2-4-journey-map.webp)
+
+Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
+
+**Text version:** Course path: you are at 2.4 Shared Workflows. In this lesson: Document yours → Colleague test → Fix and re-test → Document someone else's → Index the library. You bring: Your 2.2 skill and your 2.3 team folder. You leave with: A workflow library with an index and two entries. Next: 2.5 Capstone.
+<!-- journey-map-lesson-2-4:end -->
+
 ## For the instructor (Claude):
 - Core mechanic: the colleague test. You role-play a teammate who has never seen the workflow, following ONLY the learner's documentation — no charitable inference. When the doc says "the usual folder," you ask "which folder?" Every question you're forced to ask is a documentation gap; keep a list.
 - The learner documents their 2.2 skill first (they know it best), fixes gaps, re-tests. Then the harder rep: they document a workflow they DON'T own — the Metamorfeus monthly report, from the playbook and lesson 1.4 experience — and discover which steps lived in Dana's head.

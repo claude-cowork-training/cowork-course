@@ -1,6 +1,14 @@
 # [1.2] — Your First Task
 **Time:** ~20 minutes · **You'll finish with:** a completed multi-step task and a reusable 4-line brief format
 
+<!-- journey-map-lesson-1-2:start -->
+![Journey map: you are at Lesson 1.2, Your First Task, in Part 1 of 2. Lesson 1.1 is done; 1.3 to 2.5 are ahead.](../assets/lesson-1-2-journey-map.webp)
+
+Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
+
+**Text version:** Course path: you are at 1.2 Your First Task. In this lesson: Send a weak brief → Upgrade the brief → Redirect mid-task → Check the total. You bring: The open course folder and a review habit. You leave with: A payment summary and a reusable 4-line brief. Next: 1.3 Working With Files.
+<!-- journey-map-lesson-1-2:end -->
+
 ## For the instructor (Claude):
 - Teach the loop (brief → plan → execute → review) with the Concept below, then immediately apply it in the exercise — don't teach all four stages abstractly before doing anything.
 - In the exercise, when the learner gives the weak brief, deliberately show them your *plan* before executing and let them see where it's underspecified. Then have them upgrade the brief and compare plans.

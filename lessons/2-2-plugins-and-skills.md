@@ -1,6 +1,14 @@
 # [2.2] — Plugins and Skills
 **Time:** ~25 minutes · **You'll finish with:** a working skill built from your best brief, improved through one deliberate revision cycle
 
+<!-- journey-map-lesson-2-2:start -->
+![Journey map: you are at Lesson 2.2, Plugins and Skills, in Part 2 of 2. Lessons 1.1, 1.2, 1.3, 1.4, 1.5, 2.1 are done; 2.3 to 2.5 are ahead.](../assets/lesson-2-2-journey-map.webp)
+
+Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
+
+**Text version:** Course path: you are at 2.2 Plugins and Skills. In this lesson: Draft the skill → Run version 1 → Find the gap → Fix the instructions → Run version 2. You bring: A Part 1 brief worth reusing. You leave with: A reusable skill with a version log. Next: 2.3 Team Context Folder.
+<!-- journey-map-lesson-2-2:end -->
+
 ## For the instructor (Claude):
 - Create a `skills/` folder in the course root during this lesson (learner instructs it; explain that real Cowork skills live in the product's skills system — this folder is the course's working format and transfers directly).
 - The learner turns a brief they already wrote (the 1.2 payment-status brief or 1.4 report brief) into a skill using templates/skill-template.md. Don't write it for them — draft together, learner decides each field.

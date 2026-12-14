@@ -1,6 +1,14 @@
 # [1.5] — Agents and Parallel Work
 **Time:** ~25 minutes · **You'll finish with:** a three-track research project run in parallel and synthesized into one recommendation memo
 
+<!-- journey-map-lesson-1-5:start -->
+![Journey map: you are at Lesson 1.5, Agents and Parallel Work, in Part 1 of 2. Lessons 1.1, 1.2, 1.3, 1.4 are done; 2.1 to 2.5 are ahead.](../assets/lesson-1-5-journey-map.webp)
+
+Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
+
+**Text version:** Course path: you are at 1.5 Agents and Parallel Work. In this lesson: Split into three tracks → Research in parallel → Review each track → Synthesize the memo. You bring: Briefs (1.2) and source labels (1.3). You leave with: Three track files and a recommendation memo. Next: 2.1 Connectors (Part 2 begins).
+<!-- journey-map-lesson-1-5:end -->
+
 ## For the instructor (Claude):
 - The teaching pivot: lessons 1.1–1.4 were one task at a time; real work is several at once. Teach decomposition (independent tracks) → parallel execution → synthesis.
 - Run the three research tracks from `brief.md` as parallel workstreams where the environment supports it; if running them concurrently isn't possible in the learner's setup, run them as three cleanly separated sequential tracks and say so honestly — the *decomposition and synthesis* skill is the lesson, parallelism is the accelerator.

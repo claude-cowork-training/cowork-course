@@ -1,6 +1,14 @@
 # [2.1] — Connectors
 **Time:** ~20 minutes · **You'll finish with:** one connected tool (or the fallback drill), a cross-boundary task completed, and a written connection policy for yourself
 
+<!-- journey-map-lesson-2-1:start -->
+![Journey map: you are at Lesson 2.1, Connectors, in Part 2 of 2. Lessons 1.1, 1.2, 1.3, 1.4, 1.5 are done; 2.2 to 2.5 are ahead.](../assets/lesson-2-1-journey-map.webp)
+
+Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
+
+**Text version:** Course path: you are at 2.1 Connectors. In this lesson: Permissions first → Pick one source → Cross the boundary → Write your policy. You bring: Part 1 skills: briefs, review, source checks. You leave with: Meeting prep notes and a connection policy. Next: 2.2 Plugins and Skills.
+<!-- journey-map-lesson-2-1:end -->
+
 ## For the instructor (Claude):
 - Teach the permission model FIRST, before anything gets connected — deliberate beats maximal.
 - Then guide connecting one real tool (calendar or file storage is the easiest win). You cannot connect it for them; walk them through their client's connector settings and verify by reading something trivial from the connected tool.

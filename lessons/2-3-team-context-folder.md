@@ -1,6 +1,14 @@
 # [2.3] — Team Context Folder
 **Time:** ~25 minutes · **You'll finish with:** the cold-vs-context experiment run and your own team's context folder started from the blank kit
 
+<!-- journey-map-lesson-2-3:start -->
+![Journey map: you are at Lesson 2.3, Team Context Folder, in Part 2 of 2. Lessons 1.1, 1.2, 1.3, 1.4, 1.5, 2.1, 2.2 are done; 2.4 to 2.5 are ahead.](../assets/lesson-2-3-journey-map.webp)
+
+Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
+
+**Text version:** Course path: you are at 2.3 Team Context Folder. In this lesson: Cold run → Context run → Trace differences → Build your kit → Cut weak lines. You bring: Examples beat instructions (1.4); your skill (2.2). You leave with: Cold and context digests and a starter team folder. Next: 2.4 Shared Workflows.
+<!-- journey-map-lesson-2-3:end -->
+
 ## For the instructor (Claude):
 - The proof IS the lesson: the same brief run cold vs. run with /scenarios/team-sim/ attached. Run cold first. Don't soften the cold output — its genericness is the point.
 - Walk the team-sim folder as the worked example (about → style → glossary → playbooks → examples), then have the learner start THEIR OWN folder from templates/team-context-folder/ — real team, real terms. This is the first lesson where they build for their actual job.

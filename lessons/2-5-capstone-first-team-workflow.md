@@ -1,6 +1,14 @@
 # [2.5] — Capstone: Your First Team Workflow
 **Time:** ~30 minutes · **You'll finish with:** one complete, documented, twice-run workflow for a real task from your week — plus the handoff note that makes it your team's
 
+<!-- journey-map-lesson-2-5:start -->
+![Journey map: you are at Lesson 2.5, Capstone, in Part 2 of 2. Lessons 1.1, 1.2, 1.3, 1.4, 1.5, 2.1, 2.2, 2.3, 2.4 are done; this is the last lesson.](../assets/lesson-2-5-journey-map.webp)
+
+Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
+
+**Text version:** Course path: you are at 2.5 Capstone. In this lesson: Select a task → Build and run → Pressure-test → Revise the rules → Hand off. You bring: Brief, skill, context, documentation, review. You leave with: A documented, twice-run workflow and a handoff note. Finish: course complete.
+<!-- journey-map-lesson-2-5:end -->
+
 ## For the instructor (Claude):
 - Everything converges: brief (1.2), context (2.3), skill (2.2), documentation (2.4), review habit (every lesson). Your job is quality control at each gate, not construction — the learner builds.
 - Selection gate first. Score their candidate task against the three criteria below; if it fails one, help them pick again. Common failure: choosing the impressive task instead of the frequent one. Steer to boring-and-weekly.

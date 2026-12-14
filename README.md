@@ -12,7 +12,23 @@ Learn Claude Cowork by *doing*, inside Claude itself. No videos, no signup. Down
 
 Returning later? Say **"continue"** — your progress lives in `my-progress.md`.
 
+<!-- journey-map-hub-how-it-works:start -->
+![How every lesson runs: say start lesson, learn the idea, do the exercise, review the output, answer 3 questions, progress is saved. Say continue to resume.](assets/how-every-lesson-runs.webp)
+
+The same six stages repeat in every lesson. An orientation map, not a screenshot.
+
+**Text version:** Say "start lesson 1.1" → Learn the idea → Do the exercise → Review the output → Answer 3 questions → Progress is saved. Say "continue" to pick up where you left off. Practice files are fictional and stay inside the course folder.
+<!-- journey-map-hub-how-it-works:end -->
+
 ## Curriculum
+
+<!-- journey-map-hub-roadmap:start -->
+![Course roadmap: Part 1, lessons 1.1 to 1.5, covers core skills from a folder tour to a research memo. Part 2, lessons 2.1 to 2.5, builds team systems from connectors to a capstone workflow.](assets/course-roadmap.webp)
+
+The ten lessons in order, what each one produces, and the thread that connects them. An orientation map, not a screenshot.
+
+**Text version:** Part 1 · Core skills: 1.1 What Is Claude Cowork → 1.2 Your First Task → 1.3 Working With Files → 1.4 Documents and Decks → 1.5 Agents and Parallel Work. Part 2 · Team systems: 2.1 Connectors → 2.2 Plugins and Skills → 2.3 Team Context Folder → 2.4 Shared Workflows → 2.5 Capstone. The thread: Brief (1.2) → Skill (2.2) → Context (2.3) → Shared workflow (2.4) → Capstone (2.5).
+<!-- journey-map-hub-roadmap:end -->
 
 | # | Lesson | Time | You'll finish with |
 |---|---|---|---|

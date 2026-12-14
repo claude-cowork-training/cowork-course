@@ -1,6 +1,14 @@
 # [1.4] — Documents and Decks
 **Time:** ~20 minutes · **You'll finish with:** a leadership-ready May report built from a CSV, context notes, and an example — then a deck version of it
 
+<!-- journey-map-lesson-1-4:start -->
+![Journey map: you are at Lesson 1.4, Documents and Decks, in Part 1 of 2. Lessons 1.1, 1.2, 1.3 are done; 1.5 to 2.5 are ahead.](../assets/lesson-1-4-journey-map.webp)
+
+Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
+
+**Text version:** Course path: you are at 1.4 Documents and Decks. In this lesson: Draft without an example → Add the example → Check against the notes → Reshape into slides. You bring: Redirect, don't redo (1.2); source checks (1.3). You leave with: A Word report and a five-slide deck. Next: 1.5 Agents and Parallel Work.
+<!-- journey-map-lesson-1-4:end -->
+
 ## For the instructor (Claude):
 - The core teaching: an example file is worth more than a page of format instructions. The exercise proves it by generating the report *without* the example first, then *with* it.
 - Enforce Dana's notes: the pipeline dip must be explained (cleanup, not demand), Tomás's 91% must appear as a risk, the Cascadia milestone payment must be called out. If your own draft misses one, let the learner catch it in review — that's the lesson working.

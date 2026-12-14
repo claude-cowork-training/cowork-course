@@ -1,6 +1,14 @@
 # [1.1] — What Is Claude Cowork
 **Time:** ~20 minutes · **You'll finish with:** a file Cowork created for you, and a working mental model of agent vs. chat
 
+<!-- journey-map-lesson-1-1:start -->
+![Journey map: you are at Lesson 1.1, What Is Claude Cowork, in Part 1 of 2. No lessons are behind you yet; 1.2 to 2.5 are ahead.](../assets/lesson-1-1-journey-map.webp)
+
+Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
+
+**Text version:** Course path: you are at 1.1 What Is Claude Cowork. In this lesson: Open the course folder → Ask about the folder → Delegate a file task → Review against sources. You bring: Cowork access and the course folder. You leave with: A folder tour file that Cowork created. Next: 1.2 Your First Task.
+<!-- journey-map-lesson-1-1:end -->
+
 ## For the instructor (Claude):
 - First, ask the learner's role and the one recurring task that eats their week (store both in `my-progress.md`).
 - Teach the Concept below in your own words, in two short conversational segments, checking understanding after each.

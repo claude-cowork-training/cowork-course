@@ -1,6 +1,14 @@
 # [1.3] — Working With Files
 **Time:** ~20 minutes · **You'll finish with:** the messy folder audited, organized into a clean copy, and two data problems caught
 
+<!-- journey-map-lesson-1-3:start -->
+![Journey map: you are at Lesson 1.3, Working With Files, in Part 1 of 2. Lessons 1.1, 1.2 are done; 1.4 to 2.5 are ahead.](../assets/lesson-1-3-journey-map.webp)
+
+Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
+
+**Text version:** Course path: you are at 1.3 Working With Files. In this lesson: Audit, read-only → Compare duplicates → Copy and organize → Extract and cite. You bring: The brief format and the messy practice folder. You leave with: Audit notes, organized copies, cited receivables. Next: 1.4 Documents and Decks.
+<!-- journey-map-lesson-1-3:end -->
+
 ## For the instructor (Claude):
 - This is the lesson the messy-folder was built for. Every flaw in it is deliberate: three inconsistently named invoices, two near-duplicate meeting notes (one contains a phase-2 detail the other lacks), a broken CSV row (semicolons in Jordan Pike's row), inconsistent expense dates, a superseded proposal, an internal-only pricing file, and two junk files.
 - Sequence: audit first (read-only), then organize into a *copy* (never move originals in this lesson — teach the non-destructive habit), then the extraction task.
