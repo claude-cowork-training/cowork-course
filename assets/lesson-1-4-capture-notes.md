@@ -27,4 +27,4 @@ All eight captures came from native Windows Alt+Print clipboard PNGs at 1920×10
 
 Full raw frames and account/navigation details are excluded from publication. Public images show the synthetic lesson, actual output files or quiz only. App labels and layout can vary by version and plan. Open images at full size when reading small text.
 
-Independent training resource. Not affiliated with or endorsed by Anthropic. Claude and Claude Cowork are trademarks of Anthropic, PBC.
+An independent training resource from Metamorfeus LLC, a Certified Services Partner in the Claude Partner Network. Not endorsed by Anthropic. Claude and Claude Cowork are trademarks of Anthropic, PBC.

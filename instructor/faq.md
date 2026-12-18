@@ -24,4 +24,4 @@ Yes — that's the point of Part 2. Each person downloads their own copy. If you
 The product evolves. Check this repo's CHANGELOG.md for updates, and if the mismatch isn't covered, the maintainers want to know — open an issue on the GitHub repo.
 
 **"Who made this course?"**
-An independent training resource at claudecoworktraining.com. Not affiliated with or endorsed by Anthropic. Claude and Claude Cowork are trademarks of Anthropic, PBC.
+An independent training resource from Metamorfeus LLC, a Certified Services Partner in the Claude Partner Network. Not endorsed by Anthropic. Claude and Claude Cowork are trademarks of Anthropic, PBC.
