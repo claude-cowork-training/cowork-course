@@ -1,5 +1,5 @@
 # [1.5] — Agents and Parallel Work
-**Time:** ~25 minutes · **You'll finish with:** a three-track research project run in parallel and synthesized into one recommendation memo
+**Time:** ~20 minutes · **You'll finish with:** a three-track research project run in parallel and synthesized into one recommendation memo
 
 <!-- journey-map-lesson-1-5:start -->
 ![Journey map: you are at Lesson 1.5, Agents and Parallel Work, in Part 1 of 2. Lessons 1.1, 1.2, 1.3, 1.4 are done; 2.1 to 2.5 are ahead.](../assets/lesson-1-5-journey-map.webp)

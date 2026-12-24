@@ -1,5 +1,5 @@
 # [1.3] — Working With Files
-**Time:** ~20 minutes · **You'll finish with:** the messy folder audited, organized into a clean copy, and two data problems caught
+**Time:** ~25 minutes · **You'll finish with:** the messy folder audited, organized into a clean copy, and two data problems caught
 
 <!-- journey-map-lesson-1-3:start -->
 ![Journey map: you are at Lesson 1.3, Working With Files, in Part 1 of 2. Lessons 1.1, 1.2 are done; 1.4 to 2.5 are ahead.](../assets/lesson-1-3-journey-map.webp)

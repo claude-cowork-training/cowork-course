@@ -32,11 +32,11 @@ The ten lessons in order, what each one produces, and the thread that connects t
 
 | # | Lesson | Time | You'll finish with |
 |---|---|---|---|
-| 1.1 | [What Is Claude Cowork](https://claudecoworktraining.com/course/1-1-what-is-cowork/) | 20 min | The agent-vs-chat model, proven on your first Cowork-created file |
+| 1.1 | [What Is Claude Cowork](https://claudecoworktraining.com/course/1-1-what-is-cowork/) | 15 min | The agent-vs-chat model, proven on your first Cowork-created file |
 | 1.2 | [Your First Task](https://claudecoworktraining.com/course/1-2-first-task/) | 20 min | The brief → plan → execute → review loop, plus mid-task redirecting |
-| 1.3 | [Working With Files](https://claudecoworktraining.com/course/1-3-working-with-files/) | 20 min | A 16-file mess audited, organized, and mined — non-destructively |
-| 1.4 | [Documents and Decks](https://claudecoworktraining.com/course/1-4-documents-and-decks/) | 20 min | A leadership-ready report and its deck, built from data + context + an example |
-| 1.5 | [Agents and Parallel Work](https://claudecoworktraining.com/course/1-5-agents-and-parallel-work/) | 25 min | A three-track research project decomposed, parallelized, and synthesized |
+| 1.3 | [Working With Files](https://claudecoworktraining.com/course/1-3-working-with-files/) | 25 min | A 16-file mess audited, organized, and mined — non-destructively |
+| 1.4 | [Documents and Decks](https://claudecoworktraining.com/course/1-4-documents-and-decks/) | 25 min | A leadership-ready report and its deck, built from data + context + an example |
+| 1.5 | [Agents and Parallel Work](https://claudecoworktraining.com/course/1-5-agents-and-parallel-work/) | 20 min | A three-track research project decomposed, parallelized, and synthesized |
 | 2.1 | [Connectors](https://claudecoworktraining.com/course/2-1-connectors/) | 20 min | Your first connected tool and a personal connection policy |
 | 2.2 | [Plugins and Skills](https://claudecoworktraining.com/course/2-2-plugins-and-skills/) | 25 min | A reusable skill, improved through a deliberate revision cycle |
 | 2.3 | [Team Context Folder](https://claudecoworktraining.com/course/2-3-team-context-folder/) | 25 min | The cold-vs-context experiment, and your own team's context folder started |

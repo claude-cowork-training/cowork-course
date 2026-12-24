@@ -1,5 +1,5 @@
 # [1.1] — What Is Claude Cowork
-**Time:** ~20 minutes · **You'll finish with:** a file Cowork created for you, and a working mental model of agent vs. chat
+**Time:** ~15 minutes · **You'll finish with:** a file Cowork created for you, and a working mental model of agent vs. chat
 
 <!-- journey-map-lesson-1-1:start -->
 ![Journey map: you are at Lesson 1.1, What Is Claude Cowork, in Part 1 of 2. No lessons are behind you yet; 1.2 to 2.5 are ahead.](../assets/lesson-1-1-journey-map.webp)

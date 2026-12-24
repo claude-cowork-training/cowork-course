@@ -1,5 +1,5 @@
 # [1.4] — Documents and Decks
-**Time:** ~20 minutes · **You'll finish with:** a leadership-ready May report built from a CSV, context notes, and an example — then a deck version of it
+**Time:** ~25 minutes · **You'll finish with:** a leadership-ready May report built from a CSV, context notes, and an example — then a deck version of it
 
 <!-- journey-map-lesson-1-4:start -->
 ![Journey map: you are at Lesson 1.4, Documents and Decks, in Part 1 of 2. Lessons 1.1, 1.2, 1.3 are done; 1.5 to 2.5 are ahead.](../assets/lesson-1-4-journey-map.webp)
