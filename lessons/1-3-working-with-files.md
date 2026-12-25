@@ -66,7 +66,7 @@ In File Explorer, open your course folder, then scenarios, then messy-folder. In
 Send the audit request below in Claude and press Enter. Wait for audit.md, then open it from the course folder. Check the problems list against the originals: Jordan Pike uses semicolons in a comma-separated file, and expense dates use three formats. The audit writes a report without editing inputs.
 
 ```text
-Read everything in scenarios/messy-folder and write audit.md in the course root: what each file is, plus a 'problems found' section ? duplicates, outdated versions, broken data, files that don't belong.
+Read everything in scenarios/messy-folder and write audit.md in the course root: what each file is, plus a 'problems found' section — duplicates, outdated versions, broken data, files that don't belong.
 ```
 
 ![Step 2: Claude identifies near-duplicates, the misleading FINAL filename and broken CSV data.](../assets/lesson-1-3-audit-findings.png)
@@ -89,7 +89,7 @@ Create organized/ in the course root with subfolders by client plus internal/, a
 
 ### Step 5: Review the organized copy
 
-Wait for completion, then open organized/ in File Explorer and read ORGANIZING-NOTES.md. It maps every source to its copy and explains uncertain names or placements. Compare copies with originals; all 16 matched byte-for-byte in this run. The tree shown is Claude?s completion summary, independently checked against the saved folder. A folder called internal/ does not itself restrict access.
+Wait for completion, then open organized/ in File Explorer and read ORGANIZING-NOTES.md. It maps every source to its copy and explains uncertain names or placements. Compare copies with originals; all 16 matched byte-for-byte in this run. The tree shown is Claude’s completion summary, independently checked against the saved folder. A folder called internal/ does not itself restrict access.
 
 ![Step 5: Claude summarizes brightline/, cascadia/, ferrostar/ and internal/, plus the mapping and uncertainty note.](../assets/lesson-1-3-organized-after.png)
 
@@ -98,14 +98,14 @@ Wait for completion, then open organized/ in File Explorer and read ORGANIZING-N
 Send the extraction request below, then open receivables.md from the course folder. Our file opened in Visual Studio Code; Ctrl+Shift+V opens Markdown Preview. Your editor may differ. Check the opening warning before using any total. None of these source files establishes a confirmed unpaid balance.
 
 ```text
-From the originals, extract every outstanding amount owed to Metamorfeus into receivables.md ? invoice, client, amount, source file ? and flag uncertain items. Distinguish documented invoiced amounts from confirmed unpaid balances. Keep the May $6,000 rough note separate, and separate proposals or contract values from issued invoices. Cite original source paths. Stop for review after saving.
+From the originals, extract every outstanding amount owed to Metamorfeus into receivables.md — invoice, client, amount, source file — and flag uncertain items. Distinguish documented invoiced amounts from confirmed unpaid balances. Keep the May $6,000 rough note separate, and separate proposals or contract values from issued invoices. Cite original source paths. Stop for review after saving.
 ```
 
 ![Step 6: The actual saved receivables.md states that documented invoiced amounts do not confirm an unpaid balance.](../assets/lesson-1-3-extract-review.png)
 
 ### Step 7: Trace a figure back to its source
 
-Scroll to the issued-invoice table and open the cited original file. April is 54 ? $185 + $500 = $10,490; March is 62 ? $185 = $11,470. Their sum is $21,960 invoiced. Keep May?s $6,000 unconfirmed note outside that total. Ferrostar?s contract and Cascadia?s proposals belong in separate categories, not issued receivables. Report your source check to Claude.
+Scroll to the issued-invoice table and open the cited original file. April is 54 × $185 + $500 = $10,490; March is 62 × $185 = $11,470. Their sum is $21,960 invoiced. Keep May’s $6,000 unconfirmed note outside that total. Ferrostar’s contract and Cascadia’s proposals belong in separate categories, not issued receivables. Report your source check to Claude.
 
 ![Step 7: The actual invoice table cites both original paths and totals $21,960 invoiced; payment status remains unknown.](../assets/lesson-1-3-receivables-citations.png)
 
