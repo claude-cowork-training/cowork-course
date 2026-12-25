@@ -25,3 +25,7 @@ Captured in real Claude Desktop on Windows, 21 November 2026, continuing fiction
 Same PNGs, instructions and alt text go to WordPress and GitHub. WordPress uses original-only srcset, responsive dimensions, original-image links and wrapping prompt blocks. Public image pixel equality and alt text are checked by publish.py verify. sync_verify.py verifies ZIP parity, outside-lesson WXR isolation and original hashes. Raw captures and full WXR/ZIP backups are ignored and private. Credentials remain in the existing external Hostinger-kit secrets file and are loaded only at runtime.
 
 Rebuild this session using baseline.py before any new run, save_clipboard.py immediately after a fresh native capture, shots.json, annotate_native.py, prepare.py, finish_records.py, publish.py upload|publish|verify, sync_verify.py and verify_local.py. Do not replay the old baseline against a changed live page. The older HTML recovery kit remains a dated Lesson 1.1 snapshot; use this session's evidence for 1.3. A clean-machine install/live restore and public ZIP delivery endpoint remain unverified.
+
+## Update, 25 December 2026
+
+Five pictures of Claude were replaced with new ones from a fresh run in the Claude desktop app 20.3155.1.0 on Windows: audit-findings, compare-notes, copy-request, organized-after and quiz-complete. They are unscaled crops of the real app with red and yellow marks added. The File Explorer picture and the two pictures of receivables.md are still from 21 November 2026.
