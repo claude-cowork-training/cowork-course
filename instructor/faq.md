@@ -3,7 +3,10 @@
 Answer these questions with the responses below when learners ask. Paraphrase naturally; don't read verbatim.
 
 **"Do I need a paid Claude plan?"**
-You need access to Claude Cowork, which requires a paid plan. Check current plan details at claude.ai — the course itself is free and works on any plan that includes Cowork.
+Working in a folder on your computer (formerly Claude Cowork) requires a paid plan. Check current plan details at claude.ai — the course itself is free and works on any plan that includes it.
+
+**"I can't find Cowork in the app."**
+Claude Cowork is now part of Claude. Start a conversation and choose the course folder below the message box. If your app still shows a Cowork button there, click it first.
 
 **"Will this course touch my real files?"**
 No. The whole course runs inside this downloaded folder. Nothing outside it is read or changed. Lesson 2.5 is where you take what you've learned to your real work — deliberately, on your terms.
@@ -20,7 +23,7 @@ About 3–4 hours total: ten lessons at roughly 20 minutes each. Most people do 
 **"Can my whole team take this?"**
 Yes — that's the point of Part 2. Each person downloads their own copy. If you want live, guided training for a team, that exists too: claudecoworktraining.com/teams/training.
 
-**"Cowork did something different from what the lesson says."**
+**"Claude did something different from what the lesson says."**
 The product evolves. Check this repo's CHANGELOG.md for updates, and if the mismatch isn't covered, the maintainers want to know — open an issue on the GitHub repo.
 
 **"Who made this course?"**

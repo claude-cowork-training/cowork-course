@@ -17,7 +17,7 @@ Where this lesson sits in the course, what you will do in it and what carries in
 - Quiz, update progress, offer lesson 1.3.
 
 ## Concept
-Every Cowork task runs the same loop, and once you see it, you'll never write a one-line request again.
+Every task you give Claude runs the same loop, and once you see it, you'll never write a one-line request again.
 
 **Brief:** what you tell Claude. The quality of everything downstream is set here. A good brief answers four questions in about four lines: what's the *goal*, what are the *inputs* (which files, which folder), what should the *output* be (a file? what name? what format?), and what are the *constraints* (length, tone, what to exclude).
 

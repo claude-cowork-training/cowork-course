@@ -1,12 +1,12 @@
 # [1.1] — What Is Claude Cowork
-**Time:** ~15 minutes · **You'll finish with:** a file Cowork created for you, and a working mental model of agent vs. chat
+**Time:** ~15 minutes · **You'll finish with:** a file Claude created for you, and a working mental model of agent vs. chat
 
 <!-- journey-map-lesson-1-1:start -->
 ![Journey map: you are at Lesson 1.1, What Is Claude Cowork, in Part 1 of 2. No lessons are behind you yet; 1.2 to 2.5 are ahead.](../assets/lesson-1-1-journey-map.webp)
 
 Where this lesson sits in the course, what you will do in it and what carries into the next lesson. An orientation map, not a screenshot.
 
-**Text version:** Course path: you are at 1.1 What Is Claude Cowork. In this lesson: Open the course folder → Ask about the folder → Delegate a file task → Review against sources. You bring: Cowork access and the course folder. You leave with: A folder tour file that Cowork created. Next: 1.2 Your First Task.
+**Text version:** Course path: you are at 1.1 What Is Claude Cowork. In this lesson: Open the course folder → Ask about the folder → Delegate a file task → Review against sources. You bring: The Claude desktop app and the course folder. You leave with: A folder tour file that Claude created. Next: 1.2 Your First Task.
 <!-- journey-map-lesson-1-1:end -->
 
 ## For the instructor (Claude):
@@ -21,24 +21,26 @@ There are two ways to work with AI, and confusing them is why most people underu
 
 **Chat** is question-and-answer. You ask, it answers, and then *you* do the work of putting that answer somewhere useful — copying it into a doc, reformatting it, saving it. The AI never touches your actual files.
 
-**Cowork** is delegation. You point Claude at a folder — this one, right now — and it can open the files inside, read them, create new ones, and save results where they belong. The copy-paste step disappears, and with it the ceiling on what you can hand off. "Summarize this" becomes "read all twelve of these, write the summary as a new file, and flag anything contradictory."
+**Working with Claude in a folder** is delegation. You point Claude at a folder — this one, right now — and it can open the files inside, read them, create new ones, and save results where they belong. The copy-paste step disappears, and with it the ceiling on what you can hand off. "Summarize this" becomes "read all twelve of these, write the summary as a new file, and flag anything contradictory."
 
-Two things keep this safe. **Scope:** Cowork only sees what you point it at. Giving it this course folder is like handing a colleague one drawer of your filing cabinet — not the keys to the office. Everything in this course happens inside this folder, nothing outside it. **Review:** an agent works fast, and you stay in charge by checking what it produces. Every lesson in this course ends with you reviewing an output, because that habit is the difference between delegating and abdicating.
+Two things keep this safe. **Scope:** Claude only sees what you point it at. Giving it this course folder is like handing a colleague one drawer of your filing cabinet — not the keys to the office. Everything in this course happens inside this folder, nothing outside it. **Review:** an agent works fast, and you stay in charge by checking what it produces. Every lesson in this course ends with you reviewing an output, because that habit is the difference between delegating and abdicating.
 
 One more idea to carry forward: the files in `/scenarios/` belong to **Metamorfeus**, a fictional AI consultancy you'll be "working at" for the next ten lessons. Its clients, people, and numbers are all synthetic — but the mess is realistic, because it's modeled on how real shared drives actually look.
 
 <!-- lesson-1-1-visual-walkthrough:start -->
 ## Visual walkthrough: open the course folder
 
-You need [Claude Desktop](https://claude.ai/download). If you don’t see a Cowork option, you have the new Claude: start a conversation and give it access to the course folder.
+You need [Claude Desktop](https://claude.ai/download). Claude Cowork is now part of Claude, so you’ll see “Claude” in the app.
 
 These pictures are from Windows, taken in November 2026, so your version may look slightly different. Our copy of the folder is called cowork-course-demo.
 
-### 1–2. Choose Cowork and open the folder menu
+### 1–2. Start a conversation and open the folder menu
 
-Start a new conversation in Claude Desktop. Click Cowork below the message box, then click the folder button. The first time, it says “Project or folder”. Later it shows the name of the folder you chose.
+Start a new conversation in the Claude desktop app. Then click the folder button below the message box. The first time, it says “Project or folder”. Later it shows the name of the folder you chose. If your app shows a Cowork button there, click that first.
 
-![Claude Desktop with 1 highlighting Cowork and 2 highlighting the selected course folder control.](../assets/lesson-1-1-step-01-02-cowork-mode.png)
+![The older Claude Desktop layout, with 1 highlighting the Cowork button and 2 highlighting the selected course folder control.](../assets/lesson-1-1-step-01-02-cowork-mode.png)
+
+This picture shows the older layout, with a Cowork button (1). In the new Claude, go straight to the folder button (2).
 
 ### 3. Add the course folder
 
@@ -137,7 +139,7 @@ Claude asks you three short questions, one at a time. Then ask it to save your p
 
 ## Check yourself
 1. In your own words: what's the difference between what happened in step 1 and step 2?
-2. If you point Cowork at your Downloads folder, can it also read your Documents folder? Why or why not?
+2. If you point Claude at your Downloads folder, can it also read your Documents folder? Why or why not?
 3. Why does every lesson end with you reviewing the output instead of just trusting it?
 
 ## Going further

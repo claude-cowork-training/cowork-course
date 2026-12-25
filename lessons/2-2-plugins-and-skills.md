@@ -10,7 +10,7 @@ Where this lesson sits in the course, what you will do in it and what carries in
 <!-- journey-map-lesson-2-2:end -->
 
 ## For the instructor (Claude):
-- Create a `skills/` folder in the course root during this lesson (learner instructs it; explain that real Cowork skills live in the product's skills system — this folder is the course's working format and transfers directly).
+- Create a `skills/` folder in the course root during this lesson (learner instructs it; explain that real Claude skills live in the product's skills system — this folder is the course's working format and transfers directly).
 - The learner turns a brief they already wrote (the 1.2 payment-status brief or 1.4 report brief) into a skill using templates/skill-template.md. Don't write it for them — draft together, learner decides each field.
 - The first run must surface at least one imperfection. If the output is somehow perfect, introduce the variation test (run it against different inputs) until something breaks — the maintenance loop IS the lesson.
 - "Done" looks like: `skills/[their-skill-name].md` exists, has been run twice, and version 2's instructions differ from version 1's in at least one deliberate way, noted at the bottom of the file.

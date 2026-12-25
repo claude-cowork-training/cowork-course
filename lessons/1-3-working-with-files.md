@@ -19,7 +19,7 @@ Where this lesson sits in the course, what you will do in it and what carries in
 ## Concept
 Real work lives in folders that look exactly like `scenarios/messy-folder`: three naming conventions for the same client's invoices, a "FINAL" file that isn't, near-duplicate notes, a CSV someone broke, and a pricing sheet that should never leave the building sitting next to the team-photo logistics.
 
-Cowork's file skills come in three escalating levels, and this lesson runs all three.
+Claude's file skills come in three escalating levels, and this lesson runs all three.
 
 **Audit** — read everything, change nothing. "Tell me what's here, what's duplicated, what's outdated, what looks broken." This is safe on any folder and is always the right first move on unfamiliar territory.
 

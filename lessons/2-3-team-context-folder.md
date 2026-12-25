@@ -17,7 +17,7 @@ Where this lesson sits in the course, what you will do in it and what carries in
 - Quiz, update progress, offer 2.4.
 
 ## Concept
-Five people using Cowork alone produce five styles of output, five sets of habits, and five different answers to "what does a status report look like here." The fix costs one folder.
+Five people using Claude alone produce five styles of output, five sets of habits, and five different answers to "what does a status report look like here." The fix costs one folder.
 
 A **team context folder** is a shared location holding what your team knows that Claude doesn't: who you are and what you make (*about*), how you write (*style guide*), what your words mean (*glossary* — every team has a private language; "the board numbers" means something specific at Metamorfeus and nothing anywhere else), how recurring work runs (*playbooks*), and what good looks like (*examples* — lesson 1.4 proved one example beats paragraphs of instructions; this folder is where those examples live permanently).
 

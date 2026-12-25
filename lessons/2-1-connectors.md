@@ -18,7 +18,7 @@ Where this lesson sits in the course, what you will do in it and what carries in
 - Quiz, update progress, offer 2.2.
 
 ## Concept
-Everything so far ran on files you handed over. Connectors remove the handing-over: Cowork can read your calendar, search your messages, pull documents from cloud storage — the systems your job actually runs on.
+Everything so far ran on files you handed over. Connectors remove the handing-over: Claude can read your calendar, search your messages, pull documents from cloud storage — the systems your job actually runs on.
 
 The skill of this lesson isn't clicking "connect." It's the **permission model**, three facts that should shape every connection decision. First, *connectors are scoped*: connecting your calendar grants calendar access, nothing else — each tool is its own decision, like the folder-scoping rule from 1.1 extended outward. Second, *access is not authorship*: reading your inbox and sending mail as you are wildly different grants; know which one you're giving. Third, *connected doesn't mean consulted*: Claude uses connected tools when a task calls for them, but your brief still controls what's in scope — which is why briefs now need a line they never needed before: *which sources to use*.
 

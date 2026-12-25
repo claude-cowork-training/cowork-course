@@ -4,6 +4,11 @@
 - Demo GIF of the "start lesson 1.1" moment (native-PNG walkthroughs for all ten lessons are complete; capture list in [assets/SHOT-LIST.md](assets/SHOT-LIST.md))
 - Social-preview image for the repo
 
+## [1.0.12] — 2026-12-25
+- Claude Cowork is now part of Claude, so the course files say “Claude” or “the Claude desktop app”. The course name, lesson titles and file names stay the same.
+- Lesson 1.1: the opening steps start from a normal conversation. A Cowork button is mentioned only for people who still see the older layout.
+- FAQ: added an answer for learners who can't find Cowork in the app.
+
 ## [1.0.11] — 2026-12-11
 - Added 13 genuine native-PNG Lesson 2.5 capstone steps with target arrows, numbered circles and matching accessible legends. All ten lesson walkthroughs are now present; earlier lesson content is preserved.
 - Used the course-supported synthetic weekly-digest fallback, preserving five actual attempts: clean and four degraded/confirmation runs. One isolated CSV cell is malformed; revisions add typed validation, limited-draft handling, an explicitly chosen demo rubric and fixture aliases. Original data/results and the two failed colleague tests are retained privately; the third documentation-only same-author test passes. RED was not exercised.

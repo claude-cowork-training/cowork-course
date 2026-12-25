@@ -1,6 +1,8 @@
 # Start Here
 
-Point Claude Cowork at this folder and say: **"start lesson 1.1"**
+Point Claude at this folder and say: **"start lesson 1.1"**
+
+(Claude Cowork is now part of Claude. Same course, new name in the app.)
 
 That's it. Claude reads `instructor/INSTRUCTOR.md` and becomes your course instructor — one lesson at a time, with exercises on the practice files in `/scenarios/`, quizzes before you advance, and a progress file it keeps for you.
 
