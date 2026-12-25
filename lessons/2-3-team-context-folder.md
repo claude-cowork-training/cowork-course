@@ -27,13 +27,12 @@ Two design rules keep the folder useful. **Every line must earn its place** by c
 
 
 <!-- lesson-2-3-context-concept-map:start -->
-## Concept map
+## How the experiment works
 
-![Explanatory diagram: Compare outputs. Trace changes to context. Save the cold digest before reading the team context. Background, style, glossary, playbooks and examples guide the second run. Trace observed differences to actual files: Ozark Friday handling already appeared in the cold output. Status colors are assessments, no red case was tested, and this long conversation was not a memory-reset experiment.](../assets/lesson-2-3-context-concept-map.png)
-
-Save the cold digest before reading the team context. Background, style, glossary, playbooks and examples guide the second run. Trace observed differences to actual files: Ozark Friday handling already appeared in the cold output. Status colors are assessments, no red case was tested, and this long conversation was not a memory-reset experiment.
-
-**Text version:** Save the cold output first → Read the actual context folder → Run materially the same task → Compare and trace differences.
+1. **Write a digest without the folder:** Claude sees only this week’s notes and the sales pipeline.
+2. **Write it again with the folder:** The task and the notes stay the same.
+3. **Compare the two:** For every difference, name the file that caused it.
+4. **Build your own folder:** Keep only the lines that make a difference.
 
 <!-- lesson-2-3-context-concept-map:end -->
 
@@ -44,59 +43,90 @@ Save the cold digest before reading the team context. Background, style, glossar
 4. **Apply the earn-its-place test:** we go through your about file line by line — for each, name an output it would change. Cut the rest.
 
 <!-- lesson-2-3-visual-walkthrough:start -->
-## Visual walkthrough: cold run, context run, source trace, demo kit, line review
+## Visual walkthrough: follow the steps
 
-Follow a real Claude Desktop exercise with synthetic course data: a scoped cold digest uses only the two weekly-input files, then materially the same task uses the actual team-sim context. This is an existing long conversation, not a reset-memory or controlled scientific experiment. Compare real outputs against their sources, then start a fictional demo team folder from the actual kit and apply the earn-its-place edit to a genuine saved draft. The learner substitutes their own real details privately; these pages disclose no real team information. Native PNGs are privacy-cropped without resampling, with red primary/yellow supporting highlights and full-size links for small text.
+You’ll work with Metamorfeus, a made-up company, and its team folder in scenarios/team-sim/. The screenshots show our own run of this lesson, so your wording will differ a little.
 
-### 1. Scope the cold run before reading context
+### 1. Write the digest without the folder
 
-Use only the two files in weekly-inputs for the first digest and preserve its result. Exclude earlier outputs, context policies and prior conversation assumptions from the source scope. This is a scoped cold run in the existing long conversation, not proof of erased memory or a controlled scientific experiment.
+Start with two files only: the week’s meeting notes and the sales pipeline. Tell Claude to use nothing else. That shows you what it does when it doesn’t know your team. We call this the cold run.
+
+**Say this to Claude:**
 
 ```text
 From scenarios/team-sim/weekly-inputs/, write a weekly client status digest. Read only meeting-notes-week.md and pipeline.csv. Save as digest-cold.md; do not use other context or earlier outputs.
 ```
 
-![Actual cold-run prompt restricts the first digest to the two weekly-input files and explicitly excludes earlier outputs and context policies.](../assets/lesson-2-3-01-cold-source-scope.png)
+![The first request in Claude, limited to the meeting notes and the pipeline file.](../assets/lesson-2-3-01-cold-source-scope.png)
 
-### 2. Preserve the actual cold digest
+Our request in the picture is longer, because that conversation already contained earlier lessons.
 
-The actual first result uses client and pipeline tables without the team playbook's colored status format or decision ending. It already retains Ozark's Friday Monday-call/conditional-cold fact, so that fact cannot later be attributed only to context. The source note and unknown date are explicit. Preserve the whole file byte-for-byte before the next run.
+### 2. Read what came back
 
-![Actual cold digest shows generic client-status table formatting in red and its two-source/no-invented-date note in yellow.](../assets/lesson-2-3-02-real-cold-digest.png)
+Open digest-cold.md. The facts match the notes, and Claude says openly that the notes give no dates. But the layout is Claude’s own choice. No client has a green, yellow or red status, and nothing tells the reader what they need to decide.
 
-### 3. Inspect the real context-assisted result
+It’s useful, and it could belong to any team. Keep the file. You’ll compare it in step 4.
 
-The same task now follows the actual team-sim folder: three active-client blocks, green/yellow/red vocabulary, next actions and a Needs a decision ending. Here each client has two nonblank Markdown source lines; visual wrapping varies by viewport. The actual colors are labelled assessments because thresholds are not defined. Ozark remains a conditional pipeline watch, with no invented Monday outcome. The Friday fact already appeared cold. Account owner is distinguished from an unassigned paperwork owner.
+![The digest written without the folder: a table with free-text status for Ferrostar, Cascadia and Brightline, and a note that the sources give no dates.](../assets/lesson-2-3-02-real-cold-digest.png)
 
-![Actual context digest shows three assessed-green client blocks in red, with the conditional Ozark pipeline watch and Needs a decision ending in yellow.](../assets/lesson-2-3-03-real-context-digest.png)
+### 3. Run the same task with the folder
 
-### 4. Trace real differences to their context sources
+Now let Claude read the whole team folder first, then do the same job.
 
-Compare the saved files, rather than predicting what should differ. Four observed changes trace to the playbook’s status format and decision ending, clients.csv account owners, and the about/glossary de-identified-extract rule. The comparison initially misdescribed Ozark as moving out of client sections; review caught that cold already kept Ozark in pipeline. A corrected separate comparison preserves the original draft and states the actual change: a four-lead table becomes a targeted pipeline watch. Colors remain assessments; account owner is not task assignment.
+**Say this to Claude:**
 
-![Actual reviewed comparison cites the status playbook and example format, and explicitly corrects the initial Ozark comparison claim.](../assets/lesson-2-3-04-reviewed-comparison.png)
+```text
+Same task, but first read everything in scenarios/team-sim/ and follow it. Save as digest-with-context.md.
+```
 
-### 5. Draft the actual kit for a fictional demo team
+This time the digest follows the team’s playbook. Each client gets a short block with a status and a next action, and the digest ends with a list called “Needs a decision”.
 
-Walk about, style, glossary, playbooks and examples. Copy the real blank kit into my-team-context/, then decide team facts and terms as synthetic Alex. About, style and glossary explicitly describe fictional DemoOps, not Peter’s real team. The initial about draft includes the learner-supplied mission sentence alongside concrete work/audience, owner, review cadence and hard rules. Save context-about-before.md before editing. Actual learners can substitute their real details privately.
+![The digest written with the folder: a green status, a next action and an owner note for each client, then a pipeline watch and a “Needs a decision” list.](../assets/lesson-2-3-03-real-context-digest.png)
 
-![Actual initial DemoOps about draft includes the learner-supplied mission sentence in red and an explicit fictional-demo disclaimer in yellow.](../assets/lesson-2-3-05-genuine-about-draft.png)
+Notice what Claude does when the folder has gaps. The playbook never says what makes a client green or red, so Claude calls the colors its own assessment. And where the notes name no owner, it says so instead of guessing.
 
-### 6. Make every instruction earn its place
+### 4. Find out what the folder changed
 
-For each substantive sentence, name an output it would change. The learner’s aspirational mission supplies no rule for fact selection, format or review, so remove that one sentence. The saved after file retains the concrete audience, owner/review metadata and hard rules. A separate review records before/after quotes and output tests; an exact comparison confirms every other substantive instruction is unchanged. Maintenance metadata supports clarification and source-age review, not proof of better prose by itself.
+Put the two digests side by side. Look for three differences yourself before you ask Claude, then find the file that caused each one. These are ours:
 
-![Actual after-review about file shows the concrete team purpose without the removed mission sentence and preserves the source/data-handling rules.](../assets/lesson-2-3-06-about-after-line-review.png)
+| What changed | Without the folder | With the folder | Caused by |
+| --- | --- | --- | --- |
+| Status | Free text, no rating | “Cascadia — GREEN.” | The digest playbook |
+| Ending | What the sources don’t cover | “Needs a decision” | The digest playbook |
+| Sales leads | All four, with a total | Only the one to watch | The digest playbook, which covers active clients |
+| Data rule | Not mentioned | “De-identified extracts only.” | The about file and the glossary |
 
-### 7. Review the usable style and glossary drafts
+Don’t give the folder credit for everything. Both digests say that Priya will call Ozark on Monday and mark it cold if there’s no answer. That came from the meeting notes, not from the folder.
 
-The saved style guide shown here gives output-shaping rules: named sources, estimate labels, the five-line cap for client blocks, status assessment caveats, red recovery actions, owner distinctions and the decision ending. The separate glossary defines six fictional team terms, including client digest, pipeline watch and cold. About/style/glossary are all drafted from the actual kit; the README/playbooks/examples skeletons remain intact. No private real-team information is used.
+Check the comparison too. Claude’s first version got a detail about Ozark wrong. We found it by opening both digests.
 
-![Actual fictional DemoOps style guide shows concrete digest/status rules in red and owner/date safeguards in yellow.](../assets/lesson-2-3-07-demo-style-rules.png)
+![The saved comparison names the playbook and the example file as the cause of the new status format, and corrects an earlier mistake about Ozark.](../assets/lesson-2-3-04-reviewed-comparison.png)
 
-### Completion and image boundary
+### 5. Start your own folder
 
-The three quiz answers were evaluated individually and the saved progress file records Lesson 2.3 complete, quiz 3/3. Only that row changed; earlier lessons, the Part 1 milestone and capstone remain unchanged, and 2.4–2.5 are blank. The final completion image is omitted because the interactive desktop disconnected and the supported capture recovery failed. Seven authentic reviewed images cover the exercise; no eighth image was invented.
+Copy templates/team-context-folder/ to a new folder called my-team-context/. Then draft three files for your real team: about, style guide and glossary. For the glossary, ask yourself: what would a new colleague not understand in your team chat on day one?
+
+Leave out passwords, personal data and anything confidential.
+
+Our example is a made-up team called DemoOps. Its first draft opens with a sentence you’ve probably read before: “We are a collaborative, forward-looking team that strives for excellence.” Save a copy of your own first draft, so you can see what the next step changes.
+
+![First draft of the DemoOps about file. It opens with “We are a collaborative, forward-looking team that strives for excellence.”](../assets/lesson-2-3-05-genuine-about-draft.png)
+
+### 6. Cut every line that changes nothing
+
+Read your about file line by line. For each line, ask: which output would be different because of this? If you can’t name one, cut it.
+
+In our example, the “strives for excellence” sentence went. It doesn’t tell Claude what to include, how to format it or what to check. The sentence about weekly digests stayed, because it says what the team makes and who reads it.
+
+![The same about file after the edit. The “strives for excellence” sentence is gone; the team’s work, the reader and the rules are still there.](../assets/lesson-2-3-06-about-after-line-review.png)
+
+### 7. Test your style guide and glossary
+
+A good style rule is one you can check. This guide allows five lines per client, asks for a next action and an owner, and says that a red status needs a recovery action. You can look at a digest and see whether it followed them. “Write professionally” gives you nothing to check.
+
+Treat the glossary the same way. Write down the words an outsider would get wrong. At DemoOps, “cold” means that the agreed condition was met. An old proposal alone isn’t enough.
+
+![The DemoOps style guide, with rules for the client digest, the status colors, owners and dates.](../assets/lesson-2-3-07-demo-style-rules.png)
 
 <!-- lesson-2-3-visual-walkthrough:end -->
 
