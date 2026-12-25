@@ -54,6 +54,8 @@ You’ll work in scenarios/messy-folder, which belongs to our made-up company, M
 
 ### 1. Look at the mess
 
+In last time’s conversation, type **start lesson 1.3** and send it. Claude explains the three kinds of file work and gives you the first request.
+
 Open the course folder in File Explorer, then scenarios, then messy-folder. There are 16 files. Three invoices are named in three different ways, two sets of notes come from the same meeting, and one file is called “FINAL”. Don’t fix anything yet.
 
 ![File Explorer shows the original filenames and 16-item count. The two May 12 meeting notes need comparison.](../assets/lesson-1-3-messy-before.png)
@@ -68,15 +70,23 @@ Claude reads all 16 files and writes a report. It doesn’t change them.
 Read everything in scenarios/messy-folder and write audit.md in the course root: what each file is, plus a 'problems found' section — duplicates, outdated versions, broken data, files that don't belong.
 ```
 
+Claude may word its suggestion a little differently. Either one works.
+
 Open audit.md and check a few of its findings. In the contact list, the row for Jordan Pike uses semicolons where the others use commas. In the April expenses, the dates are written in three ways.
 
 ![Claude identifies near-duplicates, the misleading FINAL filename and broken CSV data.](../assets/lesson-1-3-audit-findings.png)
 
 ### 3. Compare before you choose
 
-There are two sets of notes from the May 12 meeting. Read both, then ask Claude to compare them. Which one would you keep?
+There are two sets of notes from the May 12 meeting. Claude asks you to compare them yourself first. Open both. What does each one have that the other doesn’t? Which one would you keep? Tell Claude what you found. If you’re not sure, say so.
 
-It’s a trap. Only the informal notes mention billing codes for a possible second phase. Only the tidy notes give the exact dates, such as the July 15 go-live. Throw either one away and you lose something, so keep both.
+**For example:**
+
+```text
+Only the informal notes mention a possible phase 2 for billing codes, and I'm not sure which one Dana should keep.
+```
+
+Claude answers with a table of what each one has. It’s a trap. Only the informal notes mention billing codes for a possible second phase. Only the tidy notes give the exact dates: July 15 for the go-live and May 20 for the sample review. Throw either one away and you lose something, so keep both.
 
 ![Keeping only the tidy note loses phase 2; keeping only the informal note loses exact dates. Retain both sources.](../assets/lesson-1-3-compare-notes.png)
 
@@ -94,7 +104,7 @@ Create organized/ in the course root with subfolders by client plus internal/, a
 
 ### 5. Check the copy
 
-Open the new organized folder and read ORGANIZING-NOTES.md. It lists every file, its new name, and the ones Claude wasn’t sure about. Compare a few copies with their originals. In our run, all 16 matched exactly.
+Open the new organized folder and read ORGANIZING-NOTES.md. It lists every file, its new name, and the ones Claude wasn’t sure about. In our run there were six. One was the May invoice. Claude changed “FINAL” in its name to “unconfirmed”, because nothing in the file confirms that it was sent. Compare a few copies with their originals. In our run, all 16 matched exactly. Then tell Claude what you found. It waits for your answer before going on.
 
 One warning: a folder called “internal” doesn’t protect anything. Whoever can open the main folder can open that one too.
 
@@ -110,7 +120,7 @@ One warning: a folder called “internal” doesn’t protect anything. Whoever 
 From the originals, extract every outstanding amount owed to Metamorfeus into receivables.md — invoice, client, amount, source file — and flag uncertain items. Distinguish documented invoiced amounts from confirmed unpaid balances. Keep the May $6,000 rough note separate, and separate proposals or contract values from issued invoices. Cite original source paths. Stop for review after saving.
 ```
 
-Open receivables.md. It starts with a warning: these are invoiced amounts, and none of the files confirms that money is still owed.
+Open receivables.md. It starts with a warning: these are invoiced amounts, and none of the files confirms that money is still owed. Claude also noticed that Ferrostar’s contract is signed, but the folder has no Ferrostar invoices. They may be kept somewhere else.
 
 ![The saved receivables.md states that documented invoiced amounts do not confirm an unpaid balance.](../assets/lesson-1-3-extract-review.png)
 
@@ -129,7 +139,7 @@ Together that’s $21,960 invoiced. The $6,000 for May stays out, because nothin
 
 ### 8. Answer three questions
 
-Claude asks why you look before you organize, why you compare similar files by what’s in them, and why every number needs a source. Then ask it to save your progress in my-progress.md.
+Claude asks why you look before you organize, why you compare similar files by what’s in them, and why every number needs a source. Then it saves your score in my-progress.md. If it doesn’t say so, ask it to.
 
 ![Claude confirms Lesson 1.3 complete, all three quiz questions correct, saved progress and no start of Lesson 1.4.](../assets/lesson-1-3-quiz-complete.png)
 

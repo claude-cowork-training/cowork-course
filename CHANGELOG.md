@@ -4,6 +4,9 @@
 - Demo GIF of the "start lesson 1.1" moment (native-PNG walkthroughs for all ten lessons are complete; capture list in [assets/SHOT-LIST.md](assets/SHOT-LIST.md))
 - Social-preview image for the repo
 
+## [1.0.13] — 2026-12-25
+- Lesson 1.3 now follows a fresh run in the Claude desktop app: how to start, comparing the two meeting notes yourself first, the files Claude wasn't sure about, the missing Ferrostar invoices and the saved score. The findings and amounts are the same.
+
 ## [1.0.12] — 2026-12-25
 - Claude Cowork is now part of Claude, so the course files say “Claude” or “the Claude desktop app”. The course name, lesson titles and file names stay the same.
 - Lesson 1.1: the opening steps start from a normal conversation. A Cowork button is mentioned only for people who still see the older layout.
