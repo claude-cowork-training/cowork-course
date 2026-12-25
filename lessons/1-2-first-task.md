@@ -38,31 +38,37 @@ Metamorfeus scenario: Dana's todo list says to chase Brightline's unpaid invoice
 4. **Review:** check the total against the three files yourself. (Instructor: the May invoice is deliberately vague — "$6,000, sent 6/2?" — the correct output *flags* this rather than asserting it. Make sure that lands.)
 
 <!-- lesson-1-2-visual-walkthrough:start -->
-## Visual walkthrough: brief, plan, execute, review
+## Visual walkthrough: follow the steps
 
-Follow this real Lesson 1.2 run in the same Cowork conversation and synthetic course folder used in Lesson 1.1. The screenshots are native Windows PNGs with no screenshot upscaling. App labels and layout can vary by version and plan.
+Dana works at Metamorfeus, our made-up company. Dana’s to-do list says to chase Brightline about an unpaid invoice. But which one, and for how much?
 
-If you are returning, send **start lesson 1.2** or **continue** with the course folder open. See [Lesson 1.1](1-1-what-is-cowork.md) for folder setup.
+Not sure how to open the course folder? [Lesson 1.1 shows you](https://claudecoworktraining.com/course/1-1-what-is-cowork/).
 
-### Step 1: Send the weak brief
+### 1. Send a vague request
 
-Start Lesson 1.2 with the course folder open. In the same Cowork conversation, send the request below. For this exercise, Claude shows a plan first and does not save a file. The Send control is at the lower right of the composer.
+**Say this to Claude:**
 
 ```text
 Figure out the Brightline invoice situation.
 ```
 
+In this lesson, Claude shows you its plan first and doesn’t save anything yet.
+
 ![Claude composer with the vague Brightline request and step 1 marking the request and Send control.](../assets/lesson-1-2-step-01-weak-brief.png)
 
-### Step 2: Inspect the assumptions before approving the plan
+### 2. See what Claude had to guess
 
-Read the plan and its assumptions. In this real run, the weak plan could have counted the May note and described all amounts as owed. The source files do not establish payment status. This is the point to improve the brief, before Claude creates the output.
+Read the plan and its assumptions. In our run, Claude said it would most likely count a rough note about May in the total. It also asked whether to assume that everything is still unpaid. The files don’t settle either question.
+
+Fix that now, before Claude writes anything.
 
 ![Claude lists assumptions from the weak brief; step 2 highlights the ambiguous May retainer and the unsupported outstanding assumption.](../assets/lesson-1-2-step-02-check-assumptions.png)
 
-### Step 3: Give Claude the four-line brief
+### 3. Write it again in four lines
 
-Replace the vague request with a specific goal, named inputs, a named output and constraints. Type all four lines in the message box, then click Send. Here the constraints keep May separate and distinguish documented invoice amounts from proven unpaid balances.
+Send the request again with all four parts.
+
+**Say this to Claude:**
 
 ```text
 Goal: a payment-status summary for Dana.
@@ -71,45 +77,61 @@ Output: brightline-payment-status.md in the course root, with invoice number, da
 Constraints: flag ambiguity instead of guessing; keep the May retainer separate and do not treat missing payment evidence as confirmed non-payment.
 ```
 
+The last line does a lot of work. It tells Claude what to do when the files aren’t clear.
+
 ![The four-line brief typed in Claude, with step 3 outlining goal, inputs, output, constraints and Send.](../assets/lesson-1-2-step-03-four-line-brief.png)
 
-### Step 4: Compare the revised plan
+### 4. Compare the two plans
 
-Compare the new plan with the first one. The improved plan uses exactly the three invoices, keeps May separate and writes a named Markdown file. Its total is invoiced, not a claim that every invoice remains unpaid. Approve execution only after the plan matches your brief.
+The new plan uses exactly three files, keeps the May note separate and names the file it will create. The total is now called “total invoiced”, because the files don’t show what has been paid.
+
+When the plan matches your brief, tell Claude to go ahead and to pause before it saves.
 
 ![Claude-generated comparison of weak and upgraded plans, with step 4 highlighting the separate May note and corrected total label.](../assets/lesson-1-2-brief-vs-vague.png)
 
-### Step 5: Redirect at an in-progress checkpoint
+### 5. Add something halfway
 
-Tell Claude to go ahead and pause after reading the invoices, before saving. This capture uses an explicit checkpoint so the redirect can be inspected. Once Claude has read the inputs, send the requirement below in the same conversation. Do not start a new conversation or repeat the entire task.
+You’ve just remembered something. Don’t start again. Say it in the same conversation.
+
+**Say this to Claude:**
 
 ```text
 Also note which invoice todo.txt says to chase.
 ```
 
+Claude adds it and keeps the rest of the task as it was. You don’t need the pause in real work. We used it here so you can see the moment clearly.
+
 ![Claude pauses before saving and the composer contains the todo.txt redirect; step 5 marks the new requirement and Send.](../assets/lesson-1-2-plan-and-redirect.png)
 
-### Step 6: Check the completion message
+### 6. Read the closing message
 
-Wait for Claude to finish. It confirms brightline-payment-status.md was saved and that the new requirement was incorporated. In this run, todo.txt points to March invoice MM-2026-031 for $11,470. The remaining plan stayed in place. Treat this message as a cue to review the actual file, not as proof by itself.
+Claude says it saved brightline-payment-status.md, and that Dana’s list points to the March invoice, MM-2026-031, for $11,470. That’s only a message, though. The file is what counts.
 
 ![Claude confirms saving brightline-payment-status.md and incorporating the todo.txt redirect, highlighted as step 6.](../assets/lesson-1-2-step-06-redirect-incorporated.png)
 
-### Step 7: Open the saved file and check its total
+### 7. Check the total
 
-In File Explorer, open your course folder, then double-click brightline-payment-status.md. Our Markdown file opened in Visual Studio Code; we clicked Open as Preview in the editor toolbar. Your editor may differ. Check the numbers against the original files: 62 × $185 = $11,470; 54 × $185 + $500 = $10,490; their sum is $21,960. This is the documented invoice total, not a confirmed outstanding balance.
+Open the file from your course folder and compare it with the invoices.
 
-![The actual saved payment summary in Markdown Preview, with step 7 outlining the $21,960 total and the note that it is not a confirmed amount still owed.](../assets/lesson-1-2-payment-status-table.png)
+| Invoice | Calculation | Amount |
+| --- | --- | --- |
+| March | 62 hours × $185 | $11,470 |
+| April | 54 hours × $185, plus $500 | $10,490 |
+| Together | March and April | $21,960 |
 
-### Step 8: Verify May and the redirect against the sources
+That’s what Brightline was billed. It doesn’t prove that the money is still owed.
 
-Scroll down in the actual saved file. The $6,000 May retainer has no invoice number or issue date, and the send date is unconfirmed; keep it outside the confirmed-invoice total. Compare the chase section with todo.txt: it names MM-2026-031, the March invoice. Report your findings, including errors, to Claude. All 16 original scenario files remained unchanged in this demonstration.
+![The saved payment summary in Markdown Preview, with step 7 outlining the $21,960 total and the note that it is not a confirmed amount still owed.](../assets/lesson-1-2-payment-status-table.png)
+
+### 8. Check the unclear parts
+
+Scroll down. The $6,000 for May has no invoice number and no date, so it isn’t in the total, and the file says why. Then open todo.txt and check that it really names MM-2026-031. If you find a mistake, tell Claude.
 
 ![The saved file flags May as not in the total and identifies the March invoice from todo.txt, outlined as step 8.](../assets/lesson-1-2-step-08-review-may-and-chase.png)
 
-### Step 9: Finish the quiz and confirm progress
+### 9. Answer three questions
 
-Answer the three Check yourself questions in your own words: the four parts of a brief, why plan review is cheap, and why the May note must stay uncertain. Ask Claude to save your result in my-progress.md. This real run finished Lesson 1.2 with 3/3 and stopped before Lesson 1.3.
+Claude asks about the four parts of a brief, why the plan is the cheapest place to fix a problem, and why the May note stays separate. Then ask it to save your progress in my-progress.md.
 
 ![Claude confirms Lesson 1.2 complete with 3 out of 3 quiz answers, saved progress and no start of Lesson 1.3, highlighted as step 9.](../assets/lesson-1-2-step-09-quiz-complete.png)
 

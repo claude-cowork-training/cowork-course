@@ -28,13 +28,12 @@ And a course rule that's also a good starter policy: data flows in, outputs land
 
 
 <!-- lesson-2-1-permissions-concept-map:start -->
-## Concept map
+## How the lesson works
 
-![Explanatory diagram: A useful source does not imply permission. Define the task, inspect access scope and follow the permitted route. A live connection requires actual owner authorization; the demonstrated lesson uses the explicitly simulated calendar fallback and local outputs. The diagram is a permission model, not evidence of a grant or configured control.](../assets/lesson-2-1-permissions-concept-map.png)
-
-Define the task, inspect access scope and follow the permitted route. A live connection requires actual owner authorization; the demonstrated lesson uses the explicitly simulated calendar fallback and local outputs. The diagram is a permission model, not evidence of a grant or configured control.
-
-**Text version:** Choose the source and task → Check the requested access → Choose the permitted route → Review the local output.
+1. **Choose the task:** What do you need to know, and where is it?
+2. **Read the permissions:** What can Claude see? Can it change anything?
+3. **Connect, or practice first:** Use your own tool, or the practice calendar in the course.
+4. **Check the result:** Compare it with the source before you act on it.
 
 <!-- lesson-2-1-permissions-concept-map:end -->
 
@@ -46,61 +45,76 @@ Define the task, inspect access scope and follow the permitted route. A live con
 5. **Write your policy:** create `my-connection-policy.md` answering: which tools will I connect and in what order? what will I never connect? what outputs am I comfortable having written back, eventually?
 
 <!-- lesson-2-1-visual-walkthrough:start -->
-## Visual walkthrough: permissions first, simulated calendar, local review
+## Visual walkthrough: follow the steps
 
-Follow a real Lesson 2.1 demonstration in Claude Desktop using the synthetic Alex course folder. This run uses the explicitly simulated calendar fallback: no live calendar or inbox was read, no account was connected, and no external access or writeback was granted. The connector directory is shown only for orientation; detailed authorization scopes are not demonstrated. Native lossless PNGs are privacy-cropped without resampling and use red primary/yellow supporting highlights. Open an image at full size to inspect small text.
+We use the practice calendar, so you can follow along without connecting anything. If you connect your own calendar, use that one from step 4 on.
 
-### 1. Learn the permission model before connecting
+### 1. Learn what access means
 
-Treat every connector and account as a separate access decision. Review the provider's actual scopes: read and write permissions carry different review burdens, and a connector may bundle several scopes. A connection being available does not put it in every task's scope; name the allowed sources in your brief. This demonstration uses simulation and keeps outputs local.
+Claude explains the rules before you connect anything. For every tool, ask the same question: can Claude only read it, or can it change it too? Changes need much more checking.
 
-![Actual Claude teaching about per-connection scopes, read versus write access, source selection and local outputs, highlighted before the simulated exercise.](../assets/lesson-2-1-01-permission-model.png)
+![Claude teaching about per-connection scopes, read versus write access, source selection and local outputs, highlighted before the simulated exercise.](../assets/lesson-2-1-01-permission-model.png)
 
-### 2. Inspect the directory without granting access
+### 2. Look at the connectors
 
-In this Claude version, Customize → Connectors → Discover shows a Google Calendar listing and an Add control. This is a directory view, not proof of an account connection or a read-only grant. We did not select Add or Connect. Detailed authorization scopes and read/write switches are not visible here and are not demonstrated; the exercise continues with the supported simulated fallback.
+In Claude Desktop, open Customize, then Connectors, then Discover. You’ll see tools such as Google Calendar. Looking doesn’t connect anything, and we didn’t click Add. If you do, read the permissions before you agree.
 
-![Actual connector directory shows the Google Calendar listing in red and its unused Add control in yellow; no account grant or permission scope is demonstrated.](../assets/lesson-2-1-02-connector-directory.png)
+![Connector directory shows the Google Calendar listing in red and its unused Add control in yellow; no account grant or permission scope is demonstrated.](../assets/lesson-2-1-02-connector-directory.png)
 
-### 3. Review the explicitly simulated source
+### 3. Open the practice calendar
 
-Use scenarios/connector-fallback/tomorrows-calendar.md when you skip a real connection. The actual file contains five entries: 09:00 standup, 10:00 Cascadia check-in, 12:30 Halvard Foods introduction, 14:00 Ferrostar QBR prep and 16:00 Dana–Priya 1:1. These are synthetic scenario times; no real date or timezone is supplied. Check the source before requesting a local preparation document.
+Open scenarios/connector-fallback/tomorrows-calendar.md. It has five meetings, from a team standup at 09:00 to a one-to-one at 16:00. Read it now, so you can check Claude’s work later.
 
-![Actual source-code view of the simulated calendar, with the simulation heading in red and all five original meeting entries in yellow.](../assets/lesson-2-1-03-simulated-calendar.png)
+![Source-code view of the simulated calendar, with the simulation heading in red and all five original meeting entries in yellow.](../assets/lesson-2-1-03-simulated-calendar.png)
 
-### 4. Generate a local document from named sources
+### 4. Ask for meeting notes
 
-Ask for meeting-prep.md in the course folder using the simulated calendar and explicitly allowed local context. The actual output labels itself simulated and identifies its sources. Facts carry source tags; preparation items are suggestions. The scenario's relative tomorrow remains relative, with no invented real date or timezone.
+**Say this to Claude:**
 
 ```text
 Use the fallback calendar to write meeting-prep.md locally. For all five entries, preserve times, people and agendas; add suggested preparation and one question. Cite any explicitly allowed local context. Label simulation, preserve uncertainty, and do not contact anyone or write back.
 ```
 
-![Actual local meeting-prep document states SIMULATED calendar exercise, identifies the fallback source and distinguishes facts from suggestions.](../assets/lesson-2-1-04-local-simulated-prep.png)
+Claude writes meeting-prep.md. Facts show where they came from, and ideas are listed as suggestions. The calendar only says “tomorrow”, so Claude doesn’t invent a date.
 
-### 5. Check Cascadia against the original notes
+![Local meeting-prep document states SIMULATED calendar exercise, identifies the fallback source and distinguishes facts from suggestions.](../assets/lesson-2-1-04-local-simulated-prep.png)
 
-Review Rachel Vance and Lena Osei's extract-quality and July 15 go-live agenda. The formal and informal kickoff notes establish a two-clinic intake pilot and de-identified extracts only: PHI stays on Cascadia systems. Tomás's May 20 review is a historical action item, not proof it happened. The prep correctly leaves extract quality and actual readiness unknown; it suggests verifying them rather than inventing a result.
+### 5. Check one meeting closely
 
-![Actual Cascadia prep retains participants and July 15 agenda in yellow; PHI restrictions, historical extract-review action and unknown readiness are highlighted red.](../assets/lesson-2-1-05-cascadia-source-review.png)
+Take the 10:00 meeting with Cascadia. Does patient data really stay on Cascadia’s own systems? Yes. Both sets of notes from the first meeting say so.
 
-### 6. Review every entry without assuming facts or attendance
+Did Tomás check the sample by May 20? Nobody knows. The notes only show that it was planned. Claude writes it that way too, instead of reporting it as done.
 
-Check all five times, participants, owners, agendas, preparations and questions. Halvard's operations director remains unnamed and the lead source remains webinar signup. Ferrostar's old retainer is labelled historical rather than assumed current. Dana and Priya's 1:1 is not automatically Alex's meeting, and an invoice does not prove an unpaid balance. The supplied source facts support preparation; they do not authorize messages, invitations or payment actions.
+![Cascadia prep retains participants and July 15 agenda in yellow; PHI restrictions, historical extract-review action and unknown readiness are highlighted red.](../assets/lesson-2-1-05-cascadia-source-review.png)
 
-![Actual final meeting-prep entry highlights that Dana–Priya's meeting is not necessarily Alex's in red, and payment uncertainty in yellow.](../assets/lesson-2-1-06-review-attendance-and-evidence.png)
+### 6. Check the rest
 
-### 7. Write your three connection-policy answers
+Read all five entries with two questions in mind.
 
-Save my-connection-policy.md locally: which tools and order, what you will exclude, and what writebacks you might consider later. Alex's simulated policy chooses read-only work calendar first, limited project storage later, and excludes personal and sensitive systems. Outputs stay local today; any future narrow work-note update needs review of the exact content, destination and audience plus explicit approval. Writing a policy does not configure or authorize a connector.
+- Does the page state anything the sources don’t say? One client’s bill is mentioned, for example, but nothing shows that it’s unpaid.
+- Is this meeting really yours? The one at 16:00 is between Dana and Priya, so those notes are only background.
 
-![Actual saved simulated learner policy shows read-only tool order and exclusions in yellow, with local outputs and future per-action approval in red.](../assets/lesson-2-1-07-local-connection-policy.png)
+![Meeting-prep entry highlights that Dana–Priya's meeting is not necessarily Alex's in red, and payment uncertainty in yellow.](../assets/lesson-2-1-06-review-attendance-and-evidence.png)
 
-### 8. Complete the quiz and record the simulated exercise
+### 7. Write your own rules
 
-Answer the three questions individually: how reading differs from writing, why to connect one tool per real need, and why outputs stay local. In this synthetic learner run, Alex earned 3/3. The saved 2.1 row records both local outputs and the simulated fallback. Earlier progress and the Part 1 milestone stay unchanged, and 2.2–2.5 remain blank. A completed fallback drill is not evidence of a live connector setup.
+Create my-connection-policy.md and answer three questions:
 
-![Actual Claude completion summary confirms quiz 3/3 and Lesson 2.1 complete in red, with simulated fallback and the two saved local outputs highlighted yellow.](../assets/lesson-2-1-08-quiz-simulated-complete.png)
+- Which tools will I connect, and in what order?
+- What will I never connect?
+- What might Claude change for me one day, and who approves it?
+
+Our example starts with a work calendar that Claude can only read. Personal messages, banking and health data stay out. Nothing in a live tool changes without approval first.
+
+These are rules on paper. They don’t change any settings. You do that in the tool itself.
+
+![Learner policy shows read-only tool order and exclusions in yellow, with local outputs and future per-action approval in red.](../assets/lesson-2-1-07-local-connection-policy.png)
+
+### 8. Answer three questions
+
+Claude asks how reading differs from changing, why you connect one tool at a time, and why the results stay in your folder. Then ask it to save your progress in my-progress.md.
+
+![Claude completion summary confirms quiz 3/3 and Lesson 2.1 complete in red, with simulated fallback and the two saved local outputs highlighted yellow.](../assets/lesson-2-1-08-quiz-simulated-complete.png)
 
 <!-- lesson-2-1-visual-walkthrough:end -->
 

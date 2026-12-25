@@ -28,55 +28,55 @@ Two things keep this safe. **Scope:** Cowork only sees what you point it at. Giv
 One more idea to carry forward: the files in `/scenarios/` belong to **Metamorfeus**, a fictional AI consultancy you'll be "working at" for the next ten lessons. Its clients, people, and numbers are all synthetic — but the mess is realistic, because it's modeled on how real shared drives actually look.
 
 <!-- lesson-1-1-visual-walkthrough:start -->
-## Visual walkthrough: open the course in Cowork
+## Visual walkthrough: open the course folder
 
-Follow these screenshots to open the course folder in Claude Desktop. Captured on Windows on 21 November 2026; labels and layout can vary by app version and plan. The screenshots use a separate copy of the fictional course data, named cowork-course-demo.
+You need [Claude Desktop](https://claude.ai/download). If you don’t see a Cowork option, you have the new Claude: start a conversation and give it access to the course folder.
 
-### Steps 1–2: Open Cowork and choose a folder
+These pictures are from Windows, taken in November 2026, so your version may look slightly different. Our copy of the folder is called cowork-course-demo.
 
-Open a new conversation in Claude Desktop. Click Cowork below the message box, then open the folder control. On first use it says Project or folder; if you already selected a folder, it shows that folder's name, as in this screenshot. Use New in the sidebar if you are in an existing conversation.
+### 1–2. Choose Cowork and open the folder menu
 
-![Native PNG of Claude Desktop with 1 highlighting Cowork and 2 highlighting the selected course folder control.](../assets/lesson-1-1-step-01-02-cowork-mode.png)
+Start a new conversation in Claude Desktop. Click Cowork below the message box, then click the folder button. The first time, it says “Project or folder”. Later it shows the name of the folder you chose.
 
-### Step 3: Add the course folder
+![Claude Desktop with 1 highlighting Cowork and 2 highlighting the selected course folder control.](../assets/lesson-1-1-step-01-02-cowork-mode.png)
 
-In the menu that opens, click Add folder. This opens the Windows folder picker.
+### 3. Add the course folder
+
+Click Add folder. Windows opens a window where you can choose one.
 
 ![The bottom of the Project or folder menu, with step 3 highlighting Add folder.](../assets/lesson-1-1-step-03-add-folder.png)
 
-### Step 4: Select the unzipped course folder
+### 4. Select the folder you unzipped
 
-In the folder picker, open the course folder you downloaded and unzipped. Choose the folder containing instructor, lessons, scenarios and templates, then click Select Folder. Our separate demo copy is called cowork-course-demo. The image combines native-size cropped details from the same folder picker; unrelated locations and empty space are omitted.
+Find the course folder you downloaded and unzipped. You’re in the right place when you see instructor, lessons, scenarios and templates inside it. Click Select Folder.
 
 ![Windows folder picker showing the course subfolders instructor, lessons, scenarios and templates, with step 4 highlighting Select Folder.](../assets/lesson-1-1-step-04-select-course-folder.png)
 
-### Step 5: Check and allow the course folder
+### 5. Allow Claude to work in it
 
-Claude asks whether it may change files in the selected folder. Check that the name belongs to your course folder, read the message, and click Allow to continue. This tutorial uses the single-session Allow button.
+Claude asks whether it may change files in this folder. Check that the name is your course folder, then click Allow. We chose the button that allows it for this session only.
 
 ![Claude asks to change files in cowork-course-demo, with step 5 highlighting the Allow button.](../assets/lesson-1-1-step-05-folder-permission.png)
 
-### Step 6: Send the lesson start command
+### 6. Start the lesson
 
-Check that the selected course folder appears below the message box. Type start lesson 1.1, then click the orange send arrow. This is the command that asks Claude to read the instructor files and begin the course.
+Your folder’s name now appears below the message box. Type “start lesson 1.1” and click the orange arrow. Claude reads the lesson and becomes your instructor.
 
 ![Claude Desktop with cowork-course-demo attached, start lesson 1.1 typed in the message box, and step 6 highlighting the command and orange send arrow.](../assets/lesson-1-1-step-06-start-lesson.png)
 
-### Step 7, if shown: Review the additional folder access request
+### 7. Allow access in Windows (if shown)
 
-A second Windows folder access request may appear after you send the command. Read the notice and check that the path is your course folder before clicking Allow. The notice explains that Claude can read and modify files and run commands that access this folder, and that files used by the cloud session are processed on Anthropic’s servers. The screenshot leaves Don’t ask again unchecked.
+Windows may ask a second time. Check that the path is your course folder before you click Allow. The notice says that Claude can read and change files and run commands in this folder, and that files used in the session are processed on Anthropic’s servers. We left “Don’t ask again” unchecked.
 
 ![Windows Folder access request for the demo course folder, with step 7 highlighting Allow and the Don’t ask again checkbox left unchecked.](../assets/lesson-1-1-step-07-folder-access-request.png)
 
-### Step 8, if shown: Add the course folder to this session
+### 8. Add the folder to this conversation (if shown)
 
-Claude may also show a card asking to add the course folder to the current session. Check that the path names your course folder, read the notice, then click Add folder. The notice and the Windows access prompt may appear in either order. Continue when the request is dismissed and Claude resumes.
+Claude may also show a card that asks to add the folder to this session. Check the path, then click Add folder. This card and the Windows question can come in either order.
 
-![Native PNG of Claude asking to add the demo course folder to the current session, with step 8 highlighting Add folder.](../assets/lesson-1-1-step-08-confirm-session-folder.png)
+![Claude asking to add the demo course folder to the current session, with step 8 highlighting Add folder.](../assets/lesson-1-1-step-08-confirm-session-folder.png)
 
-### Continue with the lesson
-
-When Claude begins teaching, answer its opening questions, then follow the exercise below. Keep both the question and the file-creation task in the same Cowork conversation: “chat behavior” here means an answer without a saved output, not switching to the Chat button.
+Claude now asks about your role and the task that takes up most of your week. Answer, and then go on with step 9. Stay in the same conversation.
 
 <!-- lesson-1-1-visual-walkthrough:end -->
 
@@ -85,35 +85,53 @@ When Claude begins teaching, answer its opening questions, then follow the exerc
 2. **Agent behavior:** now tell me: *"Create a file called folder-tour.md in the course root that lists every file in scenarios/messy-folder with a one-line description of each."* — I'll do it.
 3. **Review:** open `folder-tour.md` yourself. Spot-check two descriptions against the real files. (Instructor: if a description is off, treat it as a teaching moment about review, not a failure.)
 
-## Visual walkthrough: ask, act and review
+## Visual walkthrough: ask, hand over, check
 
-### Step 9: Ask what is in the folder
+You’ll now do two things with the same folder. Watch what’s different about the result.
 
-In the same Cowork conversation, send: "What's in scenarios/messy-folder?" Read the answer and compare it with the actual folder. This is chat-style behavior: you received information, but no folder-tour.md output file was created. In this demonstration, Claude first reported 17 files; the groups totaled 16. We asked it to recount, and the screenshot shows its corrected answer. Checking the answer is part of the lesson.
+### 9. Ask a question
+
+**Say this to Claude:**
+
+```text
+What's in scenarios/messy-folder?
+```
+
+Claude reads the folder and tells you. Nothing changed, and no new file appeared. You got information.
+
+Now check the answer. In our run, Claude first said there were 17 files. There are 16. We asked it to count again, and it corrected itself.
 
 ![Claude corrects the count to 16 files and says nothing in the folder changed; step 9 highlights both facts.](../assets/lesson-1-1-chat-answer.png)
 
-### Step 10: Hand off the file-creation task
+### 10. Hand over a task
 
-Send: "Create a file called folder-tour.md in the course root that lists every file in scenarios/messy-folder with a one-line description of each." Wait for Claude to finish. Unlike the previous answer, this task creates a file on disk. The highlighted filename is the output to review.
+**Say this to Claude:**
+
+```text
+Create a file called folder-tour.md in the course root that lists every file in scenarios/messy-folder with a one-line description of each.
+```
+
+The course root is the main course folder. This time you get more than an answer: there is a new file on your computer. That’s the difference between asking and handing over.
 
 ![Claude confirms saving folder-tour.md with 16 entries after the exact file-creation request, highlighted as step 10.](../assets/lesson-1-1-chat-vs-agent.png)
 
-### Step 11: Find and open the saved file
+### 11. Find the new file
 
-Open File Explorer. Click the address bar (or press Ctrl+L), enter the path to your unzipped course folder, and press Enter. Our separate demo copy is C:\dev\cowork-course-demo; use your own course location. Select folder-tour.md, then double-click it. It opens in the application associated with Markdown files on your computer. These two native excerpts come from the same Explorer window.
+Open your course folder in File Explorer and double-click folder-tour.md. It’s a Markdown file, which means plain text with simple formatting. It opens in whatever program your computer uses for that.
 
 ![Explorer course-folder address and file list, with step 11 outlining the newly saved folder-tour.md; personal navigation is cropped.](../assets/lesson-1-1-new-file-proof.png)
 
-### Step 12: Review the output against its sources
+### 12. Check it against the real files
 
-Our Markdown file opened in Visual Studio Code. We clicked Open as Preview in the upper-right editor toolbar to read the table; your editor may look different. Open two source files from scenarios/messy-folder and compare their contents with the descriptions. Here, client-contacts.csv really has a semicolon-separated Jordan Pike row and missing fields. expenses-april.csv really has six expenses and three date formats. Report your findings to Claude, including any mistakes. You remain responsible for checking the result.
+Pick two descriptions, open the files they describe, and compare. We checked client-contacts.csv, which really has a broken row, and expenses-april.csv, which really has dates written in three ways.
 
-![The actual folder-tour.md open in Markdown Preview, showing 16 files and step 12 outlining the two descriptions checked against source CSVs.](../assets/lesson-1-1-review-output.png)
+Tell Claude what you found, including any mistakes. We used Visual Studio Code and clicked Open as Preview to see the table. Any other program is fine.
 
-### Step 13: Complete the quiz and check progress
+![The folder-tour.md open in Markdown Preview, showing 16 files and step 12 outlining the two descriptions checked against source CSVs.](../assets/lesson-1-1-review-output.png)
 
-Answer the three Check yourself questions in your own words. Ask Claude to record your result in my-progress.md. This demonstration finished Lesson 1.1 with all three answers correct and two output descriptions checked. Stop here to review your work before continuing to another lesson.
+### 13. Answer three questions
+
+Claude asks you three short questions, one at a time. Then ask it to save your progress in my-progress.md. Next time, say “continue” to pick up where you stopped.
 
 ![Claude confirms Lesson 1.1 complete with 3 out of 3 quiz answers and progress saved, highlighted as step 13.](../assets/lesson-1-1-quiz-complete.png)
 

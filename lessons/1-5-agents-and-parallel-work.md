@@ -29,13 +29,12 @@ One discipline carries the whole thing: **uncertainty labels survive every hop**
 
 
 <!-- lesson-1-5-research-concept-map:start -->
-## Concept map
+## How the lesson works
 
-![Explanatory diagram: Research in parallel. Synthesize after review. The three independent research tracks feed a review stage before the recommendation memo. Preserve fictional estimates and reported-but-unverified outcomes. The diagram summarizes the saved exercise; it does not rerun agents or claim a new research result.](../assets/lesson-1-5-research-concept-map.png)
-
-The three independent research tracks feed a review stage before the recommendation memo. Preserve fictional estimates and reported-but-unverified outcomes. The diagram summarizes the saved exercise; it does not rerun agents or claim a new research result.
-
-**Text version:** Three independent research tracks → Review all three saved tracks → Synthesize the recommendation → Trace the memo back to sources.
+1. **Three research tasks:** Past project, competitors and market, each in its own file.
+2. **Check all three:** Is every claim really in the source?
+3. **Write the recommendation:** Only from the files you’ve checked.
+4. **Follow claims back:** From the memo to the research file to the source.
 
 <!-- lesson-1-5-research-concept-map:end -->
 
@@ -48,69 +47,84 @@ The three independent research tracks feed a review stage before the recommendat
 6. **Review the memo:** trace one claim from memo → track file → source. Did the labels survive both hops?
 
 <!-- lesson-1-5-visual-walkthrough:start -->
-## Visual walkthrough: decompose, research, review, synthesize
+## Visual walkthrough: follow the steps
 
-Follow a real Lesson 1.5 run in Claude Desktop using the synthetic Alex course folder restored after Lessons 1.1–1.4. Native lossless PNGs are cropped without resampling and annotated with red primary and yellow supporting highlights. App labels and layout can vary by version and plan. Open any image at full size to inspect the text.
+Metamorfeus built a system that sorts machine alarms for a manufacturer called Ferrostar. Could it sell the same thing to others? All companies and figures here are made up.
 
-### 1. Separate independent research from synthesis
+### 1. Split the question
 
-Identify which tasks need another task's answer. Give independent tracks separate briefs and files, review them individually, and synthesize only afterward. Preserve uncertainty labels through every step.
+Read scenarios/research-brief/brief.md. Then ask of each part: does it need another part’s answer? If not, it can run on its own.
 
-![Real Claude explanation of decomposition, parallel research and separate synthesis, with the uncertainty-label rule highlighted.](../assets/lesson-1-5-01-decompose.png)
+![Claude explanation of decomposition, parallel research and separate synthesis, with the uncertainty-label rule highlighted.](../assets/lesson-1-5-01-decompose.png)
 
-### 2. Verify actual execution and separate outputs
+### 2. Start all three
 
-This run's activity summary shows three agents, and the completion table lists each track's own source and saved file. Concurrent execution depends on the available environment. The approximately 15-second timing is Claude-reported, not independently measured.
-
-![Real Claude activity summary reading Ran 3 agents, used 2 tools, ran a command, above a table of three completed independent research files.](../assets/lesson-1-5-02-three-agents.png)
-
-### 3. Review the engagement evidence and its limits
-
-Open the actual saved Ferrostar track. The roughly 120 versus 1,400 weekly alarms result remains client-stated, not independently measured. The roughly 70% reusable figure also keeps its approximation and missing-method caveat.
-
-![Actual Ferrostar research file in Claude's native viewer, with the client-stated outcome and missing independent measurement method in red and the approximate reusable percentage caveat in yellow.](../assets/lesson-1-5-03-ferrostar-label.png)
-
-### 4. Review the competitors' evidence limits
-
-Open the saved competitor findings. Both competitors are fictional. SentinelOps' notes give no underlying provenance, and PlantPulse's no-triage claim rests on only two user reviews. Carry those limits into any recommendation instead of presenting the claims as independently verified market facts.
+**Say this to Claude:**
 
 ```text
-Present the existing track-2-competitors.md in the native viewer without changing it. Check the fictional labels, missing provenance for Competitor A, and the two-user-review basis for PlantPulse's claim. Do not synthesize yet.
+Run the three research tasks from brief.md in parallel. Each writes its own file: track-1-ferrostar.md, track-2-competitors.md, track-3-market.md. Findings only, with source labels — no recommendations yet.
 ```
 
-![Actual saved competitor findings in Claude's native viewer: no provenance for Competitor A and fictional PlantPulse heading in yellow, with the two-user-review basis for PlantPulse's no-triage claim in red.](../assets/lesson-1-5-04-competitor-review.png)
+In our run, Claude used three agents at the same time. If your version can’t do that, it works through the tasks one after another. Either way, you get three separate files.
 
-### 5. Correct interpretations before synthesis
+![Claude activity summary reading Ran 3 agents, used 2 tools, ran a command, above a table of three completed independent research files.](../assets/lesson-1-5-02-three-agents.png)
 
-Compare Track 3 with its source. In this run, review removed an unsupported statement about the remaining survey and an interpretation about platform packaging. The revised file retains the weak, anecdotal buying note and labels the roughly 14,000 US plants figure a fictional estimate for course purposes. A count of plants is not a count of buyers.
+### 3. Check the past project
+
+Open track-1-ferrostar.md. The client says its team now looks at about 120 alarms a week instead of 1,400. That’s impressive, but nobody measured it independently, and the file says so. It also says that nobody explained how the “about 70% reusable” figure was worked out.
+
+![Ferrostar research file in Claude's viewer, with the client-stated outcome and missing independent measurement method in red and the approximate reusable percentage caveat in yellow.](../assets/lesson-1-5-03-ferrostar-label.png)
+
+### 4. Check the competitors
+
+Open track-2-competitors.md. The notes on SentinelOps don’t say where the information came from. The claim that PlantPulse doesn’t sort alarms rests on two user reviews. Both limits belong in the recommendation too.
+
+![Competitor findings in Claude's viewer: no provenance for Competitor A and fictional PlantPulse heading in yellow, with the two-user-review basis for PlantPulse's no-triage claim in red.](../assets/lesson-1-5-04-competitor-review.png)
+
+### 5. Check the market
+
+Compare track-3-market.md with its source, industry-snippets.md. We found two statements that went further than the source, and asked Claude to take them out.
+
+**Say this to Claude:**
 
 ```text
 Review track-3-market.md against industry-snippets.md. Remove unsupported interpretations from findings, preserve the source citations and fictional estimate label, then show the actual saved revised file. Do not synthesize yet.
 ```
 
-![Revised market findings in the actual native viewer: the fictional US plant estimate is highlighted red and the weak anecdotal buying-pattern basis yellow.](../assets/lesson-1-5-05-market-caveats.png)
+The file says there are about 14,000 US plants of this size, and that the number is an estimate invented for this course. It also counts plants, not buyers.
 
-### 6. Synthesize only after reviewing all three tracks
+![Revised market findings in the viewer: the fictional US plant estimate is highlighted red and the weak anecdotal buying-pattern basis yellow.](../assets/lesson-1-5-05-market-caveats.png)
 
-The actual saved 484-word memo uses the three reviewed track files as its only inputs. It gives one recommendation, three reasons and the biggest risk. Evidence cites a track file; the recommendation and reasoning are explicitly marked as inference. The proposed managed service starts with validation and a second pilot, rather than assuming the fictional evidence proves a market.
+### 6. Write the recommendation
+
+**Say this to Claude:**
 
 ```text
 From the three reviewed track files only, write recommendation-memo.md: one recommendation, three reasons, biggest risk, one page. Every factual claim cites its track file. Keep all uncertainty labels and distinguish evidence from inference.
 ```
 
-![Actual saved recommendation memo showing its three-track input list, an inference-labelled recommendation, and evidence with track-file citations.](../assets/lesson-1-5-06-synthesis-memo.png)
+Each fact names its file, and Claude’s own reasoning is marked as inference. The memo doesn’t simply say “launch it”. It says: measure the results first, and try it with a second paying client.
 
-### 7. Trace claims from memo to track to source
+![Recommendation memo showing its three-track input list, an inference-labelled recommendation, and evidence with track-file citations.](../assets/lesson-1-5-06-synthesis-memo.png)
 
-Review the saved memo, then open the cited track and its original source. The alarm counts trace through track-1-ferrostar.md to ferrostar-engagement-summary.md and remain client-stated, not independently measured. The US plant count traces through track-3-market.md to industry-snippets.md and remains a fictional estimate for course purposes. Both qualifications survived both hops; the memo does not replace them with a measured percentage or a proven market size.
+### 7. Follow two claims back
 
-![Actual memo's risk paragraph retains client-stated, not independently measured in red, while its market evidence retains fictional estimate for course purposes in yellow, with track citations visible.](../assets/lesson-1-5-07-labels-survive.png)
+Start in the memo, open the research file it names, then the source behind that.
 
-### 8. Complete the quiz and save the Part 1 milestone
+| Claim | The warning | Research file | Source |
+| --- | --- | --- | --- |
+| 120 alarms, not 1,400 | “Client-stated, not independently measured” | track-1-ferrostar.md | ferrostar-engagement-summary.md |
+| About 14,000 plants | “Fictional estimate for course purposes” | track-3-market.md | industry-snippets.md |
 
-Answer the three questions individually: which tasks are independent, why separate track files matter, and what goes wrong when synthesis drops an uncertainty label. In this demonstration, Alex scored 3/3. The saved progress file lists all four outputs and marks Part 1 complete. Earlier lesson rows are preserved and Part 2 remains blank; stop here before starting a new lesson.
+Both warnings made it all the way into the memo.
 
-![Actual Claude completion summary confirms Lesson 1.5 quiz 3/3 and Part 1 complete in red, with the saved milestone and unchanged earlier and Part 2 rows highlighted yellow.](../assets/lesson-1-5-08-quiz-complete.png)
+![Memo's risk paragraph retains client-stated, not independently measured in red, while its market evidence retains fictional estimate for course purposes in yellow, with track citations visible.](../assets/lesson-1-5-07-labels-survive.png)
+
+### 8. Finish Part 1
+
+Claude asks which tasks can run at the same time, why each has its own file, and what goes wrong when a warning disappears. Then ask it to save your progress. Part 1 is done.
+
+![Claude completion summary confirms Lesson 1.5 quiz 3/3 and Part 1 complete in red, with the saved milestone and unchanged earlier and Part 2 rows highlighted yellow.](../assets/lesson-1-5-08-quiz-complete.png)
 
 <!-- lesson-1-5-visual-walkthrough:end -->
 

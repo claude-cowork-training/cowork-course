@@ -34,13 +34,15 @@ Same inputs, different container: once the report exists, "turn this into a five
 4. **Reshape:** *"Turn may-report.docx into a 5-slide leadership deck, may-report-deck.pptx: headline, numbers, drivers, risks, next month."* Open it. Review the risk slide especially.
 
 <!-- lesson-1-4-visual-walkthrough:start -->
-## Visual walkthrough: draft, match, review, reshape
+## Visual walkthrough: follow the steps
 
-Follow a real Lesson 1.4 run in Claude Desktop using the synthetic Alex course folder restored after Lessons 1.1–1.3. Native lossless PNGs are cropped without resampling and annotated with red primary and yellow supporting highlights. App labels and layout can vary by version and plan. Open any image at full size to inspect the text.
+You’re writing the May report for Metamorfeus, the made-up company from the earlier lessons.
 
-### 1. Resume from saved progress and identify the three inputs
+### 1. Set up the task
 
-Open the course folder in Cowork and start Lesson 1.4. In a new conversation, ask Claude to read the saved progress rather than repeating earlier lessons. The three inputs are the CSV, Dana’s context notes and an example of the finished report. Keep the example unopened until the second draft.
+If you start a new conversation, this request tells Claude where you are in the course. It also keeps the example closed for now, so you can see later what it changes.
+
+**Say this to Claude:**
 
 ```text
 Read START-HERE.md, instructor/INSTRUCTOR.md, my-progress.md and lessons/1-4-documents-and-decks.md. Start Lesson 1.4 only. Introduce the exercise, then wait. Do not open last-month-report-example.md until the with-example stage.
@@ -48,59 +50,73 @@ Read START-HERE.md, instructor/INSTRUCTOR.md, my-progress.md and lessons/1-4-doc
 
 ![Claude introduces the three report inputs and confirms the April example stays unopened for the first draft.](../assets/lesson-1-4-01-introduction.png)
 
-### 2. Read the draft without an example
+### 2. Ask for a first draft
 
-Ask for May’s report using only the CSV and Dana’s notes. This real first draft is accurate but chooses its own summary, six-metric table and section order. Review those choices before supplying the example; do not assume a readable draft matches leadership’s format.
+**Say this to Claude:**
 
 ```text
 Write Metamorfeus’s May 2026 report from monthly-metrics.csv and notes-from-dana.md in scenarios/report-inputs/. Do not open last-month-report-example.md yet. Show the draft here for review.
 ```
 
+The draft is correct, but Claude chose the shape: a summary, a table with six figures, and its own order. Is that what your leadership expects?
+
 ![The without-example draft has a summary and a six-metric April-to-May comparison table.](../assets/lesson-1-4-02-without-example.png)
 
-### 3. Apply the example and open the real Word file
+### 3. Show Claude an example
 
-Now ask Claude to match the April example and save may-report.docx in the course root. Open the file. This one-page report uses Headline, Numbers, What drove it, Risks & opportunities and Next month. The example chose a headline-first opening and a four-metric, three-column table without a long formatting brief.
+Now let Claude read April’s report and write the May report the same way.
+
+**Say this to Claude:**
 
 ```text
 Redo it matching the structure, length and voice of scenarios/report-inputs/last-month-report-example.md. Save a real may-report.docx in the course root. Keep Dana’s context and correct May-versus-April arithmetic; do not invent the Cascadia payment amount.
 ```
 
-![The actual one-page May Word report follows April’s headings and four-metric three-column table.](../assets/lesson-1-4-03-word-report.png)
+Open the Word file. It starts with a headline, shows four figures instead of six, and fits on one page. You didn’t have to explain any of that. The example did.
 
-### 4. Check the context and arithmetic before reshaping
+![The one-page May Word report follows April’s headings and four-metric three-column table.](../assets/lesson-1-4-03-word-report.png)
 
-Check all three required notes in the saved report: Cascadia’s first milestone payment, two stale leads explaining the pipeline dip, and Tomás’s 91% utilization as a capacity risk. Verify the source arithmetic too. This run caught a small chat-description error: the table has three columns, not two. The saved table itself was correct. Redirect an incorrect output instead of silently rewriting it.
+### 4. Check the facts
+
+Dana’s notes contain three things the report must say. Look for each one:
+
+- Revenue includes the first payment from Cascadia.
+- The pipeline fell because two old leads were removed, not because demand dropped.
+- Tomás is at 91% utilization. That’s a risk, not a success.
+
+Then check the numbers against the table. If something is wrong, tell Claude and let it correct the file. We caught a small slip: Claude said the report’s table had two columns, but it has three. The report itself was right.
 
 ![The learner reviews Dana’s context and figures; Claude confirms the report and corrects its table-column description.](../assets/lesson-1-4-04-context-review.png)
 
-### 5. Reshape the approved report into five slides
+### 5. Turn the report into slides
 
-Use the finished report as the deck’s source. Ask for exactly five slides: headline, numbers, drivers, risks and next month. Open may-report-deck.pptx and review every slide. This is a real editable PowerPoint package; the native preview shown here is its first slide.
+**Say this to Claude:**
 
 ```text
 Turn may-report.docx into a real 5-slide leadership deck, may-report-deck.pptx, in the course root: headline, numbers, drivers, risks, next month. Reshape the finished report, preserving the figures and Dana’s context. Keep text editable and readable.
 ```
 
-![The first slide of the real five-slide PowerPoint deck states May revenue of $83.6k and 5.7 percent growth.](../assets/lesson-1-4-05-deck-headline.png)
+Open the deck and read every slide. It’s a normal PowerPoint file, so you can edit the text.
 
-### 6. Review the risk slide rather than trusting the conversion
+![The first slide of the five-slide PowerPoint deck states May revenue of $83.6k and 5.7 percent growth.](../assets/lesson-1-4-05-deck-headline.png)
 
-Inspect slide 4 closely. Team utilization of 75% must not hide Tomás’s 91% capacity risk. The pipeline’s roughly 10% fall is explained by cleanup of two stale leads, and Ferrostar’s renewal timing remains visible. The saved file was checked for five editable slides, valid Office structure and matching source figures.
+### 6. Look hard at the risk slide
+
+Slides shorten things, and a risk is easy to lose that way. On slide 4, check that Tomás’s 91% is still called a risk and isn’t hidden behind the team’s 75%. The drop in the pipeline should still have its reason, and the Ferrostar renewal should still be there.
 
 ![Slide four shows Tomás at 91 percent as a capacity risk, the pipeline cleanup explanation and Ferrostar renewal.](../assets/lesson-1-4-06-risk-slide.png)
 
-### 7. Answer the quiz one question at a time
+### 7. Answer three questions
 
-After reviewing both actual files, answer the three lesson questions individually. Explain what Dana knew beyond the CSV, why an example communicates unstated format choices, and why a deck should reshape a reviewed report. Use your own words before moving to the next question.
+Claude asks what Dana knew that the numbers didn’t show, why one example beats long instructions, and why the slides come from the finished report. Take them one at a time.
 
 ![Claude confirms the deck review and asks only the first of three Lesson 1.4 quiz questions.](../assets/lesson-1-4-07-quiz-question.png)
 
-### 8. Confirm the files and saved progress
+### 8. Check your progress
 
-Claude recorded Lesson 1.4 with quiz 3/3 and both real Office filenames. Reopen my-progress.md to verify the saved row. In this run every source and earlier output stayed unchanged, including the April example and the 16 messy-folder originals. The next lesson remains blank; completing a quiz does not itself start another lesson.
+Ask Claude to save your progress, then open my-progress.md. Lesson 1.4 should be there, with both files: may-report.docx and may-report-deck.pptx.
 
-![Claude confirms quiz 3/3 and the saved Lesson 1.4 progress row naming the real Word report and PowerPoint deck.](../assets/lesson-1-4-08-complete.png)
+![Claude confirms quiz 3/3 and the saved Lesson 1.4 progress row naming the Word report and PowerPoint deck.](../assets/lesson-1-4-08-complete.png)
 
 <!-- lesson-1-4-visual-walkthrough:end -->
 

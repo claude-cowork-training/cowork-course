@@ -31,13 +31,12 @@ One habit ties it together: **make Claude cite the file** for every claim it ext
 
 
 <!-- lesson-1-3-files-concept-map:start -->
-## Concept map
+## How the lesson works
 
-![Explanatory diagram: Audit first. Organize copies. Review. Read the original files, audit their problems, organize copies and review before extracting source-cited facts. This diagram explains the lesson; it is not a new execution or permission to move/delete original files.](../assets/lesson-1-3-files-concept-map.png)
-
-Read the original files, audit their problems, organize copies and review before extracting source-cited facts. This diagram explains the lesson; it is not a new execution or permission to move/delete original files.
-
-**Text version:** Original inputs → Audit and plan → Organized copies → Review and extract.
+1. **Look at everything:** Find duplicates, old versions and broken data. Change nothing.
+2. **Compare similar files:** Read what’s in them before you choose.
+3. **Make a clean copy:** New names and folders. The originals stay where they are.
+4. **Pull out the facts:** Each one with the file it came from.
 
 <!-- lesson-1-3-files-concept-map:end -->
 
@@ -49,71 +48,90 @@ Read the original files, audit their problems, organize copies and review before
 5. **Review:** spot-check `organized/` against the originals, and verify one receivable back to its source file.
 
 <!-- lesson-1-3-visual-walkthrough:start -->
-## Visual walkthrough: audit, compare, copy, extract
+## Visual walkthrough: follow the steps
 
-Follow this real Lesson 1.3 run in the same Cowork conversation and synthetic course folder used in Lessons 1.1 and 1.2. The screenshots are native Windows PNGs with no screenshot upscaling. App labels and layout can vary by version and plan.
+You’ll work in scenarios/messy-folder, which belongs to our made-up company, Metamorfeus. Not sure how to open the course folder? [Lesson 1.1 shows you](https://claudecoworktraining.com/course/1-1-what-is-cowork/).
 
-If you are returning, send **start lesson 1.3** or **continue** with the course folder open. See [Lesson 1.1](1-1-what-is-cowork.md) for folder setup.
+### 1. Look at the mess
 
-### Step 1: Inspect the 16 original files
+Open the course folder in File Explorer, then scenarios, then messy-folder. There are 16 files. Three invoices are named in three different ways, two sets of notes come from the same meeting, and one file is called “FINAL”. Don’t fix anything yet.
 
-In File Explorer, open your course folder, then scenarios, then messy-folder. Inspect the 16 original files. Return to the same Cowork conversation with this course folder attached and send start lesson 1.3. Lesson 1.1 shows folder setup.
+![File Explorer shows the original filenames and 16-item count. The two May 12 meeting notes need comparison.](../assets/lesson-1-3-messy-before.png)
 
-![Step 1: File Explorer shows the original filenames and 16-item count. The two May 12 meeting notes need comparison.](../assets/lesson-1-3-messy-before.png)
+### 2. Ask what’s in it
 
-### Step 2: Audit before organizing
+Claude reads all 16 files and writes a report. It doesn’t change them.
 
-Send the audit request below in Claude and press Enter. Wait for audit.md, then open it from the course folder. Check the problems list against the originals: Jordan Pike uses semicolons in a comma-separated file, and expense dates use three formats. The audit writes a report without editing inputs.
+**Say this to Claude:**
 
 ```text
 Read everything in scenarios/messy-folder and write audit.md in the course root: what each file is, plus a 'problems found' section — duplicates, outdated versions, broken data, files that don't belong.
 ```
 
-![Step 2: Claude identifies near-duplicates, the misleading FINAL filename and broken CSV data.](../assets/lesson-1-3-audit-findings.png)
+Open audit.md and check a few of its findings. In the contact list, the row for Jordan Pike uses semicolons where the others use commas. In the April expenses, the dates are written in three ways.
 
-### Step 3: Compare content before choosing a version
+![Claude identifies near-duplicates, the misleading FINAL filename and broken CSV data.](../assets/lesson-1-3-audit-findings.png)
 
-Read both May 12 originals yourself before requesting a comparison. The informal note uniquely mentions possible phase 2 billing codes. The formal note provides July 15 go-live and May 20 extract review. Ask Claude to compare and recommend what Dana should retain. A reviewed merged derivative can combine these details; preserve both original notes. This run keeps separate copies and does not create that derivative.
+### 3. Compare before you choose
 
-![Step 3: Keeping only the tidy note loses phase 2; keeping only the informal note loses exact dates. Retain both sources.](../assets/lesson-1-3-compare-notes.png)
+There are two sets of notes from the May 12 meeting. Read both, then ask Claude to compare them. Which one would you keep?
 
-### Step 4: Request renamed copies and a mapping
+It’s a trap. Only the informal notes mention billing codes for a possible second phase. Only the tidy notes give the exact dates, such as the July 15 go-live. Throw either one away and you lose something, so keep both.
 
-Enter the copy request in the same Claude message box and press Enter. Name the destination and the preservation constraint explicitly. Request a source-to-copy map so you can check every renamed file. Do not fix CSV contents during this organizing step.
+![Keeping only the tidy note loses phase 2; keeping only the informal note loses exact dates. Retain both sources.](../assets/lesson-1-3-compare-notes.png)
+
+### 4. Ask for a clean copy
+
+Say where the copy goes, how to name the files, and that the originals must not change. Ask for a list that shows which old file became which new one.
+
+**Say this to Claude:**
 
 ```text
 Create organized/ in the course root with subfolders by client plus internal/, and copy every file into the right place with consistent names like 2026-03-invoice-brightline.txt. Do not touch the originals. Add a note listing files you were not sure about, plus a source-to-copy mapping for all 16 originals. Preserve both meeting notes byte-for-byte as separate copies; do not create a merged derivative yet. Stop after organizing.
 ```
 
-![Step 4: The request creates organized/ while preserving all original contents and both meeting notes.](../assets/lesson-1-3-copy-request.png)
+![The request creates organized/ while preserving all original contents and both meeting notes.](../assets/lesson-1-3-copy-request.png)
 
-### Step 5: Review the organized copy
+### 5. Check the copy
 
-Wait for completion, then open organized/ in File Explorer and read ORGANIZING-NOTES.md. It maps every source to its copy and explains uncertain names or placements. Compare copies with originals; all 16 matched byte-for-byte in this run. The tree shown is Claude’s completion summary, independently checked against the saved folder. A folder called internal/ does not itself restrict access.
+Open the new organized folder and read ORGANIZING-NOTES.md. It lists every file, its new name, and the ones Claude wasn’t sure about. Compare a few copies with their originals. In our run, all 16 matched exactly.
 
-![Step 5: Claude summarizes brightline/, cascadia/, ferrostar/ and internal/, plus the mapping and uncertainty note.](../assets/lesson-1-3-organized-after.png)
+One warning: a folder called “internal” doesn’t protect anything. Whoever can open the main folder can open that one too.
 
-### Step 6: Keep billed and unpaid amounts distinct
+![Claude summarizes brightline/, cascadia/, ferrostar/ and internal/, plus the mapping and uncertainty note.](../assets/lesson-1-3-organized-after.png)
 
-Send the extraction request below, then open receivables.md from the course folder. Our file opened in Visual Studio Code; Ctrl+Shift+V opens Markdown Preview. Your editor may differ. Check the opening warning before using any total. None of these source files establishes a confirmed unpaid balance.
+### 6. Ask what has been billed
+
+“What are we owed?” sounds simple. But the files show what was invoiced, not what was paid. So ask Claude to keep the two apart.
+
+**Say this to Claude:**
 
 ```text
 From the originals, extract every outstanding amount owed to Metamorfeus into receivables.md — invoice, client, amount, source file — and flag uncertain items. Distinguish documented invoiced amounts from confirmed unpaid balances. Keep the May $6,000 rough note separate, and separate proposals or contract values from issued invoices. Cite original source paths. Stop for review after saving.
 ```
 
-![Step 6: The actual saved receivables.md states that documented invoiced amounts do not confirm an unpaid balance.](../assets/lesson-1-3-extract-review.png)
+Open receivables.md. It starts with a warning: these are invoiced amounts, and none of the files confirms that money is still owed.
 
-### Step 7: Trace a figure back to its source
+![The saved receivables.md states that documented invoiced amounts do not confirm an unpaid balance.](../assets/lesson-1-3-extract-review.png)
 
-Scroll to the issued-invoice table and open the cited original file. April is 54 × $185 + $500 = $10,490; March is 62 × $185 = $11,470. Their sum is $21,960 invoiced. Keep May’s $6,000 unconfirmed note outside that total. Ferrostar’s contract and Cascadia’s proposals belong in separate categories, not issued receivables. Report your source check to Claude.
+### 7. Follow a number to its source
 
-![Step 7: The actual invoice table cites both original paths and totals $21,960 invoiced; payment status remains unknown.](../assets/lesson-1-3-receivables-citations.png)
+Open the file named next to each amount and do the sum yourself.
 
-### Step 8: Finish the quiz and save progress
+| Invoice | Source file | Calculation |
+| --- | --- | --- |
+| March | invoice_brightline_march.txt | 62 × $185 = $11,470 |
+| April | INV-2026-04-Brightline.txt | 54 × $185 + $500 = $10,490 |
 
-Answer the three Check yourself questions in your own words: why audit and copy first, why compare near-duplicates by content, and why require source citations. Ask Claude to update my-progress.md. Open that file to confirm the result. This demonstration completed Lesson 1.3 with 3/3 and stopped before Lesson 1.4.
+Together that’s $21,960 invoiced. The $6,000 for May stays out, because nothing confirms that it was sent. Ferrostar’s contract and Cascadia’s proposals stay out too. Neither is an invoice.
 
-![Step 8: Claude confirms Lesson 1.3 complete, all three quiz questions correct, saved progress and no start of Lesson 1.4.](../assets/lesson-1-3-quiz-complete.png)
+![The invoice table cites both original paths and totals $21,960 invoiced; payment status remains unknown.](../assets/lesson-1-3-receivables-citations.png)
+
+### 8. Answer three questions
+
+Claude asks why you look before you organize, why you compare similar files by what’s in them, and why every number needs a source. Then ask it to save your progress in my-progress.md.
+
+![Claude confirms Lesson 1.3 complete, all three quiz questions correct, saved progress and no start of Lesson 1.4.](../assets/lesson-1-3-quiz-complete.png)
 
 <!-- lesson-1-3-visual-walkthrough:end -->
 

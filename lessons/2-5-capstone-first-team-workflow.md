@@ -26,13 +26,14 @@ Then the build runs the course in miniature: brief it against your context folde
 
 
 <!-- lesson-2-5-capstone-concept-map:start -->
-## Concept map
+## How the lesson works
 
-![Explanatory diagram: A capstone needs evidence at every handoff. Connect inputs, the clean run, isolated pressure test, instruction revision, scoped handoff test and final review. The saved capstone used synthetic data, documentation role-play and a hypothetical savings estimate. The diagram adds no new pass, quiz result, measured saving or real colleague validation.](../assets/lesson-2-5-capstone-concept-map.png)
-
-Connect inputs, the clean run, isolated pressure test, instruction revision, scoped handoff test and final review. The saved capstone used synthetic data, documentation role-play and a hypothetical savings estimate. The diagram adds no new pass, quiz result, measured saving or real colleague validation.
-
-**Text version:** Select inputs and write the brief → Run and preserve the clean result → Pressure-test an isolated input → Revise and verify the relevant rule → Test the written handoff → Review completion and the estimate.
+1. **Choose:** One task that’s frequent, regular and low-risk.
+2. **Build and run:** Check the result against the files.
+3. **Break it:** Put one mistake in a copy of the data.
+4. **Fix the rule:** Write down what should happen, and test it.
+5. **Test the page:** Could a colleague run it without asking you?
+6. **Hand it over:** One paragraph to one person.
 
 <!-- lesson-2-5-capstone-concept-map:end -->
 
@@ -46,143 +47,119 @@ Connect inputs, the clean run, isolated pressure test, instruction revision, sco
 7. **Hand off:** write `handoff-note.md` — one paragraph, addressed to a real colleague by name. Check every box in `templates/capstone-checklist.md`.
 
 <!-- lesson-2-5-visual-walkthrough:start -->
-## Visual walkthrough: select, build, pressure-test and hand off
+## Visual walkthrough: follow the steps
 
-Build a real local capstone in Claude Desktop using the course-supported synthetic Metamorfeus fallback. Select the weekly internal client digest, add task context, write a brief, save a course-format skill and a four-field workflow entry, then run it on genuine synthetic files. Preserve and review both the clean and isolated degraded-input results, document observed failure handling, test the handoff instructions and label the savings estimate honestly. No real personal data, live connector, external handoff message or automatic delivery is used. Native PNGs keep source pixels; numbered circles have target arrows and matching step legends.
+We build a weekly client digest for Metamorfeus, our made-up company. If you don’t have a task of your own yet, say “use the fallback” and build the same one.
 
-### 1. Select a frequent, repeatable, reviewable task
+### 1. Choose the task
 
-The actual selection gate chooses the course-supported synthetic Friday client-digest fallback: 3/3 for frequency, 3/3 for a stable template, and 2/3 for low stakes with conditions. It remains an internal review-only draft, because a wrong status or owner could still mislead someone. These are this run's judgement scores, not measured product ratings. No personal account or real team data is used.
+We scored the client digest from 0 to 3 on each test. It comes back every week: 3. It always has the same shape: 3. A mistake isn’t a disaster: 2, because a wrong status could still mislead someone. So we added a condition. A person checks every digest before anyone uses it.
 
-![Real Claude selection table scores the synthetic weekly digest against all three capstone criteria; numbered circle 1 and arrow point to the actual table.](../assets/lesson-2-5-01-selection-gate.png)
+![Claude selection table scores the synthetic weekly digest against all three capstone criteria.](../assets/lesson-2-5-01-selection-gate.png)
 
-**Step legend**
+**1.** Three tests, three scores, and the reason for each one.
 
-1. **Review the three selection criteria** — Choose work that recurs, follows a template and can stay safely under human review while the workflow improves.
+### 2. Build it
 
-### 2. Build the brief, context, skill and workflow entry
+Write the four-line brief from Lesson 1.2, save it as a skill, and add an entry to your library. Then check whether your team folder has everything this task needs. Ours didn’t say which clients are active, so we added a short playbook that does.
 
-Alex's actual four-field brief defines the digest goal, exact source scope, new local output and constraints. The saved course-format Markdown skill and four-field library entry use the actual templates. A new task playbook supplies active-client references, source precedence and format-only use of the old example; earlier context and library entries remain unchanged. The filename date is an operator-selected run date, not an invented week for the source notes. The trigger is conversational, with no native skill installation or scheduled task.
+![Capstone brief in Claude shows goal, inputs, output and constraints.](../assets/lesson-2-5-02-brief-and-context.png)
 
-![Actual capstone brief in Claude shows goal, inputs, output and constraints, with circle 2 and an arrow highlighting the brief fields.](../assets/lesson-2-5-02-brief-and-context.png)
+**2.** The brief: the goal, the files it may use, the result and the limits.
 
-**Step legend**
+### 3. Run it on good data
 
-2. **Review the capstone brief and source boundaries** — Make the goal, selected inputs, output naming and review constraints explicit before running the workflow.
+Read the result as if it were going to your boss. We checked every line against the notes: the three clients, the dates, and the estimated $60,000 for a lead called Ozark Freight. Where the notes name no owner, the digest says so.
 
-### 3. Run and review the real clean-input digest
+![Clean-run digest in Claude shows three assessed client blocks, Ozark's source-backed pipeline watch and a decision ending.](../assets/lesson-2-5-03-clean-run.png)
 
-The first genuine capstone run reads the selected course files and saves a new digest. Review traces the three client blocks, source dates, task-owner unknowns and Ozark's estimated $60,000 pipeline value to the actual inputs. Each client block has two logical Markdown source lines within the five-line cap. GREEN is a labelled assessment with no defined threshold; Tomás's feasibility estimate is not a commitment. The Needs a decision ending keeps unassigned work visible. The source week remains undated, and the prior Lesson 2.3 digests are not reused.
+**3.** The first digest. Check the facts, and what it marks as unknown.
 
-![Actual newly generated clean-run digest in Claude shows three assessed client blocks, Ozark's source-backed pipeline watch and a decision ending; circle 3 and arrow highlight the output.](../assets/lesson-2-5-03-clean-run.png)
+### 4. Break it on purpose
 
-**Step legend**
+Real files are never perfect. Make a copy of your files and put one mistake in it. We replaced the $60,000 with the text NOT_A_NUMBER.
 
-3. **Review the actual clean-run claims** — Check the digest against the selected sources, including task-owner uncertainty and the conditional pipeline action.
+Claude noticed and left the amount out. That was the right decision, but our instructions had never asked for it. Next time, it might decide differently.
 
-### 4. Pressure-test one isolated bad input
+![First pressure-run digest displays a limited-output warning for the malformed Ozark amount; the pipeline watch keeps the amount unavailable.](../assets/lesson-2-5-04-pressure-run.png)
 
-The instructor copies both weekly inputs into an isolated test folder and changes exactly one cell: Ozark's estimated value becomes NOT_A_NUMBER. Independent comparison verifies every other cell and the notes are unchanged. The actual v1 run misses the fault during header validation but produces a limited draft with the amount unavailable; it does not retrieve the clean $60,000 from earlier work. Review identifies the gap: the warning and omission were sensible runtime decisions, not an explicit failure policy in the skill. Preserve this outcome before revising instructions.
+**4.** The digest warns about the bad value. Nobody had written that rule down yet.
 
-![Actual first pressure-run digest displays a limited-output warning for the malformed Ozark amount, with circle 4 and arrow to the warning; the pipeline watch keeps the amount unavailable.](../assets/lesson-2-5-04-pressure-run.png)
+### 5. Write down the rule
 
-**Step legend**
+Add one more part to your page: what happens when the files are wrong? Ours says that a missing or unusable file stops the run. If a single amount is wrong, Claude writes a draft with a clear warning, leaves the amount out, and asks the owner to correct it.
 
-4. **Review the real malformed-input warning** — Compare the safe limited result with the instructions and identify which recovery decisions still depend on unstated judgement.
+![V2 workflow document in Claude shows numeric validation and the written stop-versus-limited-draft rules.](../assets/lesson-2-5-05-v2-wrong-input-rule.png)
 
-### 5. Turn the pressure-test gap into written operating rules
+**5.** When to stop, and when to continue with a warning.
 
-The actual v2 library entry adds typed, finite nonnegative numeric validation and a specific When inputs are wrong policy. Missing or unusable mandatory sources stop the run. One isolated invalid optional amount can produce an internal limited draft with a warning, no substitute/aggregate and a repair decision for Alex. Other unhandled cases stop and ask. This is Alex's chosen demo policy learned from the actual pressure outcome, not a rule attributed to the original playbook. The original skill/document snapshots and both earlier outputs are preserved.
+### 6. Run it on the bad data again
 
-![Actual v2 workflow document in Claude shows numeric validation and the written stop-versus-limited-draft rules; circle 5 and arrow highlight the limited-draft policy.](../assets/lesson-2-5-05-v2-wrong-input-rule.png)
+Same broken file, new rule. Now the digest opens with a warning in capital letters. It names the bad value and says what has to be corrected. It doesn’t quietly put the old $60,000 back.
 
-**Step legend**
+![V2 result in Claude is prominently labelled INTERNAL LIMITED REVIEW DRAFT and says validation failed on Ozark's literal bad value.](../assets/lesson-2-5-06-v2-confirmation.png)
 
-5. **Review the explicit limited-draft policy** — Write the validation outcome, visible warning and owner repair decision into the workflow so safe handling does not depend on guesswork.
+**6.** The warning is the first thing you read.
 
-### 6. Confirm the revised rule on the same degraded source
+### 7. Write the handover note
 
-The actual third end-to-end attempt uses v2 and the unchanged degraded copy. Numeric validation now catches the invalid amount and the new output explicitly says not all checks passed. It remains an internal limited draft, keeps valid notes facts and the conditional Ozark follow-up, and adds Alex's source-value repair decision. The malformed pipeline amount stays unavailable; no clean $60,000 value, substituted estimate or aggregate is supplied. The source-backed Tomás feasibility estimate is still a notes fact, not a replacement pipeline amount. All three outputs and the original snapshots stay separate.
+Write one paragraph to one colleague. Say what the workflow does, where the page is, how to start it, what to check, and whom to ask when it breaks. Save it as handoff-note.md. Ours is for Priya, who is made up, so we never sent it. Yours can go to a real person.
 
-![Actual v2 result in Claude is prominently labelled INTERNAL LIMITED REVIEW DRAFT and says validation failed on Ozark's literal bad value, with numbered circle 6 and arrow to the limitation banner.](../assets/lesson-2-5-06-v2-confirmation.png)
+![Local handoff note in Claude addresses a fictional Priya and explains the workflow, document path, trigger, review and failure route.](../assets/lesson-2-5-07-local-handoff.png)
 
-**Step legend**
+**7.** Everything Priya needs, in one paragraph.
 
-6. **Review the confirmed limited-draft result** — Verify that the saved policy now detects the fault and labels the output's limitations instead of presenting invalid data as a normal pass.
+### 8. Estimate the time you save
 
-### 7. Write a handoff someone else can follow
+How long does the task take by hand, and how often do you do it? We assumed 20 minutes by hand and 8 minutes with Claude, including the check. That’s 12 minutes a week, or 48 minutes in four weeks.
 
-The actual one-paragraph note is addressed to Priya as a fictional Metamorfeus teammate and explicitly remains local. It explains what the digest does, where its documentation lives, the manual trigger and new output path, the required source review, and how to report a break to Alex. The saved note is copied byte-for-byte to the course-root handoff-note.md required by the lesson, with the initial capstone copy preserved. This is the synthetic fallback adaptation of the real-colleague exercise, not an external message or proof of team adoption.
+Call it an estimate, and write down how you got there. Ours isn’t measured, and it leaves out the time it took to set everything up.
 
-![Actual local handoff note in Claude addresses a fictional Priya and explains the workflow, document path, trigger, review and failure route; numbered circle 7 and arrow point to the note.](../assets/lesson-2-5-07-local-handoff.png)
+![Estimate file in Claude lists hypothetical inputs and the 12-minute-per-run and 48-minute-four-week calculation, with limitations.](../assets/lesson-2-5-08-hypothetical-estimate.png)
 
-**Step legend**
+**8.** The calculation, and what it doesn’t include.
 
-7. **Review the local handoff paragraph** — Give the recipient enough written information to run and review the workflow, including where to get help when inputs are wrong.
+### 9. Run the colleague test
 
-### 8. Label the savings estimate and its assumptions
+Use the test from Lesson 2.4. Ours failed. The page never said how to choose between green, yellow and red. That’s only one question, but one is enough to fail.
 
-The saved estimate uses fictional learner assumptions: 20 active human minutes manually, 8 to invoke and review the assisted draft, one run per week. The calculation is 20−8=12 minutes per run, or 48 over a stated four-week period. It is hypothetical, not a timing measurement, wall-clock result or guarantee. Setup, training and rework are excluded, so actual savings may be lower. The eight assisted minutes include human source review. The same labelled basis appears in the workflow entry.
+![Colleague test shows one unanswered status-color question and a FAIL result.](../assets/lesson-2-5-09-colleague-gap.png)
 
-![Actual estimate file in Claude lists hypothetical inputs and the 12-minute-per-run and 48-minute-four-week calculation, with limitations; circle 8 and arrow highlight calculation and caveats.](../assets/lesson-2-5-08-hypothetical-estimate.png)
+**9.** The question the page couldn’t answer.
 
-**Step legend**
+### 10. Fill the gaps
 
-8. **Review the estimate calculation and limits** — State the assumed manual time, assisted review time and frequency, then label the result as an estimate rather than measured productivity.
+We wrote a simple rule for the colors and ran the digest again. Two clients turned yellow. One has paperwork that nobody owns, and the other has made a request that nobody has agreed to. The facts stayed the same.
 
-### 9. Preserve the colleague test's actual failure
+The second test found another gap. The notes say “Cascadia” and the client list says “Cascadia Health Group”. A new colleague can’t be sure that’s the same client, so we wrote the names down and ran it once more.
 
-The literal documentation-only colleague test finds one forced question: how should a teammate choose a status color? Assessment labels alone do not supply a decision rule. It also records two non-blocking observations about reviewer identity and lead-name matching. The failed report and tested entry snapshot are preserved; no pass is invented. Claude authored the document and role-played the colleague, so this is not an independent human usability test. The next revision supplies explicit demo choices without changing earlier source files or digest history.
+![Rubric-confirmed output in Claude shows Brightline GREEN and Cascadia/Ferrostar YELLOW demo assessments, while retaining the limited-draft warning.](../assets/lesson-2-5-10-rubric-confirmed.png)
 
-![Actual saved colleague test shows one unanswered status-color question and a FAIL result, with circle 9 and arrow to the forced question table.](../assets/lesson-2-5-09-colleague-gap.png)
+**10.** The same facts, with colors that follow a rule.
 
-**Step legend**
+### 11. Test until nobody has to ask
 
-9. **Review the forced status-selection question** — Fix the rule the documentation is missing instead of relying on the author's judgement or marking an incomplete test as passed.
+The third test had no questions left. We also wrote down what it doesn’t prove. No client was ever red, so that rule hasn’t been tried. And Claude tested a page it had helped to write.
 
-### 10. Exercise the chosen demo rubric and make name matching explicit
+![Colleague-test report in Claude shows no forced questions, PASS with same-author fixture scope, and RED untested.](../assets/lesson-2-5-11-colleague-pass.png)
 
-Alex chooses a qualitative demo rubric, explicitly separate from original-source thresholds: Brightline stays GREEN for routine progress, while Cascadia's paperwork-owner uncertainty and Ferrostar's uncommitted change request become YELLOW demo assessments. The actual v3 rerun preserves facts and numeric limitations; it does not rewrite the earlier GREEN results. The next documentation test finds the missing client aliases, so v4 writes exact synthetic fixture mappings and performs a fifth separate actual run. The final v4 result uses the same rubric with explicit client identities. RED is not exercised, and unknown or ambiguous matches stop rather than guess.
+**11.** No questions left, and the limits next to the result.
 
-![Actual rubric-confirmed output in Claude shows Brightline GREEN and Cascadia/Ferrostar YELLOW demo assessments, while retaining the limited-draft warning; circle 10 and arrow highlight the real client blocks.](../assets/lesson-2-5-10-rubric-confirmed.png)
+### 12. Go through the checklist
 
-**Step legend**
+Copy templates/capstone-checklist.md and go through it. Tick a box only if you can point to the file that proves it.
 
-10. **Review the explicit demo assessments** — Check that chosen assessment rules change only the interpretation, keep source facts intact and do not claim untested status cases.
+![Evidence-backed capstone checklist in Claude shows checked run/documentation/test/estimate items and the local fictional handoff.](../assets/lesson-2-5-12-earned-checklist.png)
 
-### 11. Re-test the final documentation and record its limits
+**12.** Behind every tick, there’s a file.
 
-The preserved documentation tests progress from one status-basis question, to one client-alias question, to zero forced questions in round three. The final entry and named dependencies answer both the clean-folder walk-through and the limited-draft case. This is a same-author role-play on the team-sim fixture, not independent human validation or another digest execution. The report records RED as untested and notes that the tested entry's stale three-attempt history count is retained for hash traceability; actual evidence contains five runs. Either short or full client headings is acceptable under the explicit alias mapping.
+### 13. Finish the course
 
-![Actual final colleague-test report in Claude shows no forced questions, PASS with same-author fixture scope, and RED untested; circle 11 and arrow point to the zero-question finding.](../assets/lesson-2-5-11-colleague-pass.png)
+Claude asks the last three questions and marks the course as complete in my-progress.md. Well done! In Lesson 1.1 you asked what was in a folder. Now you have a workflow someone else can run.
 
-**Step legend**
+![Claude response states the third answer is correct, quiz 3/3 and course complete.](../assets/lesson-2-5-13-course-complete.png)
 
-11. **Review the final zero-question finding** — Accept only the pass actually supported by the documented test, and keep its author-bias and untested-branch limits visible.
-
-### 12. Check the earned evidence before the final quiz
-
-The actual root checklist keeps all seven template items and links each to saved evidence: selection, brief, additive context, five actual runs, documented workflow, scoped colleague pass and the labelled estimate. Its additional handoff section identifies the local one-paragraph note to fictional Priya. Independent checks verify all seven boxes and preserve the template, earlier context, earlier library entries and original inputs. The screenshot shows the run, documentation, test, estimate and handoff evidence; the supported synthetic fallback is disclosed rather than presented as Peter's real weekly work.
-
-![Actual evidence-backed capstone checklist in Claude shows checked run/documentation/test/estimate items and the local fictional handoff, with circle 12 and arrow to the final gate evidence.](../assets/lesson-2-5-12-earned-checklist.png)
-
-**Step legend**
-
-12. **Review the test, estimate and handoff evidence** — Check the actual evidence and its scope before marking the capstone complete; do not turn a hypothetical estimate or local demo note into a real-world claim.
-
-### 13. Finish the quiz and record earned course completion
-
-Each of the three real capstone quiz answers was evaluated individually and earned 3/3. The authentic completion response confirms the course is complete. Saved-file checks preserve all nine earlier lesson rows and the Part 1 milestone; only 2.5, the designated capstone fields and Part 2/course-completion milestones change. The completed capstone is the supported synthetic fallback, with five actual attempts and scoped colleague tests, not proof of real team adoption or measured savings. No rollout task is started.
-
-![Real Claude response states the third answer is correct, quiz 3/3 and course complete, with circle 13 and arrow highlighting the earned result.](../assets/lesson-2-5-13-course-complete.png)
-
-**Step legend**
-
-13. **Review the earned course-completion result** — Confirm the evaluated quiz result and verify the saved completion fields while preserving earlier lesson progress.
-
-### Completion and demonstration scope
-
-The capstone uses the explicitly supported synthetic fallback, not a claim about Peter's real team or measured productivity. Actual runs and the pressure outcome were reviewed against their selected sources; the checklist, colleague test, local handoff note and labelled estimate were verified before completion. Three quiz answers were evaluated individually, 3/3. Earlier lesson rows and files remain preserved except the additive workflow index entry; only the capstone row, designated capstone fields and course-completion milestone changed. No real message was sent and no next task was started.
+**13.** Three right answers, and the course is complete.
 
 <!-- lesson-2-5-visual-walkthrough:end -->
 
