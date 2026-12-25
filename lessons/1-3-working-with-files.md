@@ -74,7 +74,9 @@ Claude may word its suggestion a little differently. Either one works.
 
 Open audit.md and check a few of its findings. In the contact list, the row for Jordan Pike uses semicolons where the others use commas. In the April expenses, the dates are written in three ways.
 
-![Claude identifies near-duplicates, the misleading FINAL filename and broken CSV data.](../assets/lesson-1-3-audit-findings.png)
+![Claude’s reply lists the main problems it found: broken data, near-duplicates, misleading or old versions, conflicting dates and files to handle carefully. A red box marks the broken data.](../assets/lesson-1-3-audit-findings.png)
+
+**2. Check a finding.** Pick one problem from the list and look at the file yourself. Here it’s the broken row in client-contacts.csv.
 
 ### 3. Compare before you choose
 
@@ -88,7 +90,9 @@ Only the informal notes mention a possible phase 2 for billing codes, and I'm no
 
 Claude answers with a table of what each one has. It’s a trap. Only the informal notes mention billing codes for a possible second phase. Only the tidy notes give the exact dates: July 15 for the go-live and May 20 for the sample review. Throw either one away and you lose something, so keep both.
 
-![Keeping only the tidy note loses phase 2; keeping only the informal note loses exact dates. Retain both sources.](../assets/lesson-1-3-compare-notes.png)
+![Claude’s table compares the informal and the structured meeting notes. Phase 2 is only in the informal notes. July 15 and May 20 are only in the structured notes. Claude recommends keeping both.](../assets/lesson-1-3-compare-notes.png)
+
+**3. See what each one has.** Only the informal notes have the possible phase 2, in red. Only the structured, tidy notes have the exact dates, in yellow.
 
 ### 4. Ask for a clean copy
 
@@ -100,7 +104,9 @@ Say where the copy goes, how to name the files, and that the originals must not 
 Create organized/ in the course root with subfolders by client plus internal/, and copy every file into the right place with consistent names like 2026-03-invoice-brightline.txt. Do not touch the originals. Add a note listing files you were not sure about, plus a source-to-copy mapping for all 16 originals. Preserve both meeting notes byte-for-byte as separate copies; do not create a merged derivative yet. Stop after organizing.
 ```
 
-![The request creates organized/ while preserving all original contents and both meeting notes.](../assets/lesson-1-3-copy-request.png)
+![The request for a clean copy, as it looks in the conversation after it was sent.](../assets/lesson-1-3-copy-request.png)
+
+**4. Send the whole request.** It says where the copy goes, how to name the files, and that the originals must not change.
 
 ### 5. Check the copy
 
@@ -108,7 +114,9 @@ Open the new organized folder and read ORGANIZING-NOTES.md. It lists every file,
 
 One warning: a folder called “internal” doesn’t protect anything. Whoever can open the main folder can open that one too.
 
-![Claude summarizes brightline/, cascadia/, ferrostar/ and internal/, plus the mapping and uncertainty note.](../assets/lesson-1-3-organized-after.png)
+![Claude’s reply shows four folders, brightline, cascadia, ferrostar and internal, with 16 files in all. A red box marks the renamed May invoice.](../assets/lesson-1-3-organized-after.png)
+
+**5. Look at what Claude changed.** The May invoice is now called “unconfirmed” instead of “FINAL”. In yellow are the four new folders.
 
 ### 6. Ask what has been billed
 
@@ -141,7 +149,9 @@ Together that’s $21,960 invoiced. The $6,000 for May stays out, because nothin
 
 Claude asks why you look before you organize, why you compare similar files by what’s in them, and why every number needs a source. Then it saves your score in my-progress.md. If it doesn’t say so, ask it to.
 
-![Claude confirms Lesson 1.3 complete, all three quiz questions correct, saved progress and no start of Lesson 1.4.](../assets/lesson-1-3-quiz-complete.png)
+![Claude says Lesson 1.3 is complete with 3 out of 3, lists what was made and checked, and says the result is saved in my-progress.md.](../assets/lesson-1-3-quiz-complete.png)
+
+**8. See your score.** All three answers are right. In yellow, Claude says where it saved the result.
 
 <!-- lesson-1-3-visual-walkthrough:end -->
 
